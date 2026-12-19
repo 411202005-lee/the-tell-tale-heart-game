@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#11100f" />
+    <meta name="description" content="The Tell-Tale Heart — a portrait point-and-click story." />
+    <title>The Tell-Tale Heart | Interactive Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="../assets/data/script-data.js" defer></script>
+    <script src="./game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell" id="game-shell">
+      <header class="masthead">
+        <a class="wordmark" href="#top" aria-label="告密的心，回到開頭">
+          <span class="wordmark-symbol" aria-hidden="true">✳</span>
+          <span>TALE<span class="wordmark-dot">.</span></span>
+        </a>
+        <div class="masthead-meta"><span class="live-dot"></span><span>互動短篇</span><span class="meta-divider">/</span><span>EDGAR ALLAN POE</span></div>
+        <button class="icon-button sound-toggle" id="sound-toggle" type="button" aria-label="靜音旁白" title="靜音旁白">
+          <svg class="sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M16 9a5 5 0 0 1 0 6M18.5 6.5a9 9 0 0 1 0 11"/></svg>
+          <svg class="sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="m17 9 5 6m0-6-5 6"/></svg>
+        </button>
+      </header>
+
+      <section class="story-heading" id="top" aria-labelledby="story-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span id="chapter-kicker">CHAPTER 01&nbsp; / &nbsp;自白與動機</span></div>
+        <div class="title-row">
+          <div>
+            <h1 id="story-title">告密的心</h1>
+            <p class="story-subtitle">THE TELL-TALE HEART <span>—</span> 互動故事</p>
+          </div>
+          <div class="chapter-counter" aria-label="目前章節"><span id="chapter-current">01</span><i></i><span id="chapter-total">08</span></div>
+        </div>
+      </section>
+
+      <section class="scene-frame" aria-label="故事場景">
+        <div class="frame-topline"><span id="scene-location">老宅・深夜</span><span class="frame-coordinate" id="scene-coordinate">41° N / 13° W</span></div>
+        <div class="artboard" id="artboard">
+          <svg class="scene-art" id="scene-art" viewBox="0 0 390 510" preserveAspectRatio="xMidYMid slice" role="img" aria-label="昏暗老宅室內場景"></svg>
+          <div class="art-vignette" aria-hidden="true"></div>
+          <div class="art-grain" aria-hidden="true"></div>
+          <div class="scene-caption"><span class="scene-caption-mark">✳</span><span id="art-caption">每一夜，都是一次練習。</span></div>
+          <div class="hotspots" id="hotspots" aria-label="可調查的場景物件"></div>
+          <div class="art-index" aria-hidden="true"><span>FIG.</span><span id="art-index-number">01</span></div>
+        </div>
+        <div class="scene-status" aria-live="polite">
+          <span class="status-mark" id="status-mark"></span>
+          <span class="scene-prompt" id="scene-prompt">點擊場景中的微光，開始調查。</span>
+          <span class="status-count" id="discovery-count">0 / 3</span>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+      <section class="narration-panel" aria-label="旁白字幕與播放控制">
+        <div class="narration-topline">
+          <div class="narration-label"><span class="audio-bars" id="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="narration-state">旁白待命</span></div>
+          <div class="caption-controls">
+            <button class="text-button active" id="lang-zh" type="button" aria-pressed="true">中</button>
+            <span class="language-divider">/</span>
+            <button class="text-button" id="lang-en" type="button" aria-pressed="false">EN</button>
+            <span class="language-divider caption-divider">·</span>
+            <button class="text-button caption-toggle" id="caption-toggle" type="button" aria-pressed="true">CC</button>
+          </div>
+        </div>
+        <div class="caption-copy" id="caption-copy" aria-live="polite" aria-atomic="true">
+          <p class="caption-zh" id="caption-zh">「沒錯，我是真的很緊張不安……」</p>
+          <p class="caption-en" id="caption-en">“True! — nervous — very, very dreadfully nervous I had been and am…”</p>
+        </div>
+        <div class="cue-note" id="cue-note">字幕時間為初步估算，仍待逐段聽校</div>
+        <div class="progress-row">
+          <span class="time-readout" id="time-current">00:00</span>
+          <input class="progress-slider" id="progress-slider" type="range" min="0" max="100" value="0" step="0.1" aria-label="目前章節音訊進度" />
+          <span class="time-readout" id="time-end">01:26</span>
+        </div>
+        <div class="transport-row">
+          <button class="transport-button previous-button" id="previous-scene" type="button" aria-label="重播本幕開頭" title="重播本幕開頭">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14M19 6l-10 6 10 6V6Z"/></svg>
+          </button>
+          <button class="play-button" id="play-button" type="button" aria-label="開始旁白">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM15 5h3v14h-3z"/></svg>
+            <span id="play-label">開始故事</span>
+          </button>
+          <button class="transport-button next-button" id="continue-button" type="button" aria-label="完成探索並繼續故事" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M5 6l10 6-10 6V6Z"/></svg>
+          </button>
+        </div>
+        <div class="footer-note"><span>建議配戴耳機</span><span>直式體驗 <b>·</b> 8 幕</span></div>
+      </section>
+
+      <footer class="page-footer"><span>BASED ON THE STORY BY EDGAR ALLAN POE</span><span>01 — 08</span></footer>
+      <audio id="narration" preload="metadata" src="../assets/audio/narration.mp3"></audio>
+
+      <div class="intro-overlay" id="intro-overlay">
+        <div class="intro-card">
+          <button class="intro-language" id="intro-language" type="button">繁中</button>
+          <div class="intro-ornament" aria-hidden="true">✳</div>
+          <p class="intro-overline" id="intro-overline">AN INTERACTIVE STORY</p>
+          <h2 id="intro-title">Some sounds, once heard,<br /><span>cannot be unheard.</span></h2>
+          <p class="intro-body" id="intro-body">Enter a sleeping old house. Hear his defense and investigate the traces that should never have been seen.</p>
+          <button class="intro-start" id="start-button" type="button" disabled><span>Loading story…</span><span aria-hidden="true">↗</span></button>
+          <p class="intro-footnote" id="intro-footnote">Sound recommended · Contains psychological horror and descriptions of murder</p>
+        </div>
+      </div>
+      <div class="ending-overlay" id="ending-overlay" aria-labelledby="ending-title" hidden>
+        <section class="ending-card">
+          <button class="ending-language" id="ending-language" type="button">繁中</button>
+          <span class="ending-mark" aria-hidden="true">✳</span>
+          <p class="intro-overline" id="ending-overline">STORY COMPLETE</p>
+          <h2 id="ending-title">Thank you for playing</h2>
+          <p class="ending-copy" id="ending-copy">The house is quiet now. The heartbeat remains.</p>
+          <h3 id="sources-heading">SOURCES</h3>
+          <ul class="source-list">
+            <li><span id="source-original">The Tell-Tale Heart by Edgar Allan Poe</span></li>
+            <li><a id="source-translation" href="https://www.thenewslens.com/article/97501" target="_blank" rel="noopener noreferrer">Chinese text · The News Lens 關鍵評論</a></li>
+            <li><a id="source-audio" href="https://www.youtube.com/watch?v=M1GMvZelD_Y" target="_blank" rel="noopener noreferrer">Audio performance · Gates of Imagination</a></li>
+          </ul>
+          <button class="intro-start" id="restart-button" type="button">Play again <span aria-hidden="true">↻</span></button>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,3548 @@
+{
+  "schemaVersion": "1.0.0-draft",
+  "status": "draft-needs-listening",
+  "generatedBy": "scripts/build-timeline-draft.mjs",
+  "sourceSegmentation": "workspace/story/scene-segmentation.draft.json",
+  "sourceSilenceAnalysis": "workspace/audio/silence-analysis.json",
+  "audio": {
+    "path": "workspace/raw_audio/The Tell-Tale Heart by Edgar Allan Poe.mp3",
+    "fileName": "The Tell-Tale Heart by Edgar Allan Poe.mp3",
+    "sizeBytes": 15917370,
+    "sha256": "31712d467d52c2a90a912a7afb7a6d376cb57055f010e4e90879f711d4b1cefb",
+    "durationMs": 994766,
+    "durationTimecode": "00:16:34.766",
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "channelLayout": "stereo",
+    "bitRate": 128008
+  },
+  "timingModel": {
+    "method": "以英文詞數比例配置旁白時間；段落邊界優先吸附鄰近的靜音區間中點，字幕 cue 再於段落內依詞數插值並嘗試吸附。4 個一對多 line 改用人工 cue 對位。",
+    "narrationWindow": {
+      "startMs": 11208,
+      "endMs": 972150,
+      "startTimecode": "00:00:11.208",
+      "endTimecode": "00:16:12.150",
+      "spanMs": 960942,
+      "startSource": "human-confirmed",
+      "endSource": "human-confirmed",
+      "confirmedBy": "user-listening",
+      "confirmedOn": "2026-12-14"
+    },
+    "intro": {
+      "startMs": 0,
+      "endMs": 11208,
+      "durationMs": 11208,
+      "note": "書名／作者／引言／開場音樂；使用者已聽校確認正文從 00:11.208 開始。"
+    },
+    "outro": {
+      "startMs": 972150,
+      "endMs": 994766,
+      "durationMs": 22616,
+      "note": "結尾音樂／名單／空白；使用者已聽校確認正文在 00:16:12.150 結束。"
+    },
+    "totalWords": 2152,
+    "wordsPerMinute": 134.4,
+    "targetBeatWords": 18,
+    "maxBeatWords": 30,
+    "snapTolerance": {
+      "paragraphMs": 8000,
+      "sceneBoundaryMs": 12000,
+      "internalCueMs": 3000
+    },
+    "assumptions": [
+      "正文旁白區間 00:11.208–00:16:12.150 已由使用者聽校確認，不再是推測值。",
+      "使用者確認旁白逐字朗讀英文全文，沒有刪節、合併或額外口白。",
+      "繁中字幕保留全部擬聲詞（如「砰砰」）與戲劇化補語，不精簡化、不改寫。",
+      "閱讀速度過快的 cue 自動延長顯示 endMs（同步後移下一 cue 的 startMs，借用後續停頓／間隔），繁中文字不變。",
+      "誤差較大的邊界（scene-03-line-002、scene-04-line-002、scene-07-line-001）僅小幅借用停頓後段，仍需人工聽校。",
+      "使用者聽校錨點已套用 17 個 unit 起點（listening-sheet.csv，秒精度）；錨點之間的 cue 仍為段內估算。",
+      "語速在整段音訊中大致穩定；實際朗讀仍有快慢變化，cue 時間仍需聽校。",
+      "靜音偵測可能漏掉被背景音樂或音效蓋住的停頓。"
+    ],
+    "confidenceDefinitions": {
+      "high": "邊界吸附到明顯靜音且距離估算點在 2 秒內，或邊界已由人工聽校確認。",
+      "medium": "邊界吸附到靜音，但距離估算點較遠或停頓較短。",
+      "low": "沒有可靠靜音可吸附，使用比例插值。"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-01",
+      "order": 1,
+      "titleZhTW": "自白與動機",
+      "startMs": 11208,
+      "endMs": 103039,
+      "durationMs": 91831,
+      "cueCount": 10,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 5,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "display-time-extended",
+        "timing-estimate",
+        "translation-paraphrase"
+      ],
+      "cues": [
+        {
+          "id": "scene-01-line-001-cue-01",
+          "unitId": "scene-01-line-001",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 1,
+          "startMs": 11208,
+          "endMs": 23073,
+          "durationMs": 11865,
+          "textEn": "True! — nervous — very, very dreadfully nervous I had been and am; but why will you say that I am mad?",
+          "textZhTW": "沒錯，我是真的很緊張不安，我一直以來就是這麼神經兮兮的。什麼？你說我瘋了，才沒有！",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 35,
+          "readingSpeedCharsPerSec": 2.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-001-cue-02",
+          "unitId": "scene-01-line-001",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 2,
+          "startMs": 23073,
+          "endMs": 33814,
+          "durationMs": 10741,
+          "textEn": "The disease had sharpened my senses — not destroyed — not dulled them. Above all was the sense of hearing acute.",
+          "textZhTW": "神經緊張，不但沒危害，反而使我的知覺更敏銳；尤其是聽力，我的聽力可是出奇敏銳，天上人間發出的聲音我全聽得見，甚至連地獄來的聲音我也聽了不少。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 63,
+          "readingSpeedCharsPerSec": 5.9,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-001-cue-03",
+          "unitId": "scene-01-line-001",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 3,
+          "startMs": 33814,
+          "endMs": 44786,
+          "durationMs": 10972,
+          "textEn": "I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad?",
+          "textZhTW": "這麼一來，你倒說說看，我這樣像是瘋了嗎？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 17,
+          "readingSpeedCharsPerSec": 1.5,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-001-cue-04",
+          "unitId": "scene-01-line-001",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 4,
+          "startMs": 44786,
+          "endMs": 51000,
+          "durationMs": 6214,
+          "textEn": "Hearken! and observe how healthily — how calmly I can tell you the whole story.",
+          "textZhTW": "你且仔細聽聽我是怎麼說這故事的，仔細觀察，你就知道我有多健康正常，我有多沉著冷靜。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 37,
+          "readingSpeedCharsPerSec": 6,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-01",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 1,
+          "startMs": 51000,
+          "endMs": 60065,
+          "durationMs": 9065,
+          "textEn": "It is impossible to say how first the idea entered my brain; but once conceived, it haunted me day and night.",
+          "textZhTW": "我是什麼時候興起這個念頭已經不可考，我只知道，打從有此念頭開始，這個想法就日夜在我腦海裡盤旋，揮之不去。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 47,
+          "readingSpeedCharsPerSec": 5.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-02",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 2,
+          "startMs": 60065,
+          "endMs": 68147,
+          "durationMs": 8082,
+          "textEn": "Object there was none. Passion there was none. I loved the old man. He had never wronged me.",
+          "textZhTW": "我之所以會對老人興起這個念頭，不是因為某個特定目的或憤怒怨恨，事實上，我愛他，我愛這個老人。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 41,
+          "readingSpeedCharsPerSec": 5.1,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-03",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 3,
+          "startMs": 68147,
+          "endMs": 77158,
+          "durationMs": 9011,
+          "textEn": "He had never given me insult. For his gold I had no desire. I think it was his eye!",
+          "textZhTW": "老人對我很好，從來沒罵過我或羞辱我，我之所以會這麼計畫，也不是圖他的財產。那究竟是為了什麼呢？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 42,
+          "readingSpeedCharsPerSec": 4.7,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-04",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 4,
+          "startMs": 77158,
+          "endMs": 86172,
+          "durationMs": 9014,
+          "textEn": "yes, it was this! One of his eyes resembled that of a vulture — a pale blue eye, with a film over it.",
+          "textZhTW": "我想，是為了他那顆眼珠子，沒錯，就是為了眼珠子，我才會興起這個念頭。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 29,
+          "readingSpeedCharsPerSec": 3.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-05",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 5,
+          "startMs": 86172,
+          "endMs": 98483,
+          "durationMs": 12311,
+          "textEn": "Whenever it fell upon me, my blood ran cold; and so by degrees — very gradually — I made up my mind to take the life of the old man,",
+          "textZhTW": "老人那隻眼睛的眼珠是淡藍色的，就像覆上了一層薄霧，像隻禿鷹的眼；每當這隻眼睛的目光掃向我，我全身的血液就會變冷、凍結。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 53,
+          "readingSpeedCharsPerSec": 4.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002-cue-06",
+          "unitId": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "sceneOrder": 1,
+          "order": 6,
+          "startMs": 98483,
+          "endMs": 103039,
+          "durationMs": 4556,
+          "textEn": "and thus rid myself of the eye forever.",
+          "textZhTW": "日復一日，漸漸地，我再也受不了老人的目光，於是下定決心要奪走他的性命，永遠地擺脫那顆眼珠子。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 41,
+          "readingSpeedCharsPerSec": 9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "display-time-extended",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。",
+            "繁中閱讀速度約 11.7 字／秒，高於建議的 10 字／秒，建議縮短或延長顯示。",
+            "顯示時間自動延長 1039 ms（借用後續空白間隔，降低繁中閱讀速度至 9 字／秒以下）；繁中文字未更動，保留擬聲詞與戲劇化補語。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "order": 2,
+      "titleZhTW": "七夜潛行",
+      "startMs": 103039,
+      "endMs": 240000,
+      "durationMs": 136961,
+      "cueCount": 16,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 13,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "timing-estimate",
+        "translation-paraphrase",
+        "zh-one-to-many"
+      ],
+      "cues": [
+        {
+          "id": "scene-02-line-001-cue-01",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 1,
+          "startMs": 103039,
+          "endMs": 105893,
+          "durationMs": 2854,
+          "textEn": "Now this is the point. You fancy me mad.",
+          "textZhTW": "光憑一顆眼珠就興起殺人念頭？你一定覺得我瘋了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 21,
+          "readingSpeedCharsPerSec": 7.4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-02",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 2,
+          "startMs": 105893,
+          "endMs": 118871,
+          "durationMs": 12978,
+          "textEn": "Madmen know nothing. But you should have seen me. You should have seen how wisely I proceeded — with what caution — with what foresight — with what dissimulation I went to work!",
+          "textZhTW": "然而，瘋子應該是瘋瘋癲癲、神經失常的吧，但你看看我，我的謀殺計畫是如此聰明機伶、如此小心、如此深謀遠慮、如此鎮定冷靜，如果我真的瘋了，我做得到這些嗎？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 65,
+          "readingSpeedCharsPerSec": 5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-03",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 3,
+          "startMs": 118871,
+          "endMs": 126226,
+          "durationMs": 7355,
+          "textEn": "I was never kinder to the old man than during the whole week before I killed him.",
+          "textZhTW": "在我預計殺人的前一星期裡，我對這個老人可是加倍的好。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 24,
+          "readingSpeedCharsPerSec": 3.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-04",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 4,
+          "startMs": 126226,
+          "endMs": 134013,
+          "durationMs": 7787,
+          "textEn": "And every night, about midnight, I turned the latch of his door and opened it — oh, so gently!",
+          "textZhTW": "那一個星期裡，每天深夜12點，我都會輕輕轉動老人房門的門鎖，打開房門，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-05",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 5,
+          "startMs": 134013,
+          "endMs": 143097,
+          "durationMs": 9084,
+          "textEn": "And then, when I had made an opening sufficient for my head, I put in a dark lantern, all closed, closed,",
+          "textZhTW": "開到和我的頭一般寬的門縫，然後，再把一盞遮光的黑提燈（用這種燈，才不致有燈光外洩）伸進門裡，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 40,
+          "readingSpeedCharsPerSec": 4.4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-06",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 6,
+          "startMs": 143097,
+          "endMs": 155559,
+          "durationMs": 12462,
+          "textEn": "so that no light shone out, and then I thrust in my head. Oh, you would have laughed to see how cunningly I thrust it in!",
+          "textZhTW": "接著我再慢慢把頭探入（天啊，你要是看到我探頭進去的模樣有多機伶，你一定會忍不住笑出來的）。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 40,
+          "readingSpeedCharsPerSec": 3.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-07",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 7,
+          "startMs": 155559,
+          "endMs": 163338,
+          "durationMs": 7779,
+          "textEn": "I moved it slowly — very, very slowly, so that I might not disturb the old man’s sleep.",
+          "textZhTW": "為了怕吵醒睡夢中的老人，我的頭移動得非常、非常緩慢，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 23,
+          "readingSpeedCharsPerSec": 3,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-08",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 8,
+          "startMs": 163338,
+          "endMs": 172024,
+          "durationMs": 8686,
+          "textEn": "It took me an hour to place my whole head within the opening so far that I could see him as he lay upon his bed.",
+          "textZhTW": "每回都得花上一個鐘頭，才能把頭完全伸進門裡邊，看到熟睡中的老人。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 29,
+          "readingSpeedCharsPerSec": 3.3,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-09",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 9,
+          "startMs": 172024,
+          "endMs": 176895,
+          "durationMs": 4871,
+          "textEn": "Ha! — would a madman have been so wise as this?",
+          "textZhTW": "哈！你說一個瘋子可能這麼聰明謹慎嗎？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 16,
+          "readingSpeedCharsPerSec": 3.3,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-10",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 10,
+          "startMs": 176895,
+          "endMs": 187223,
+          "durationMs": 10328,
+          "textEn": "And then, when my head was well in the room, I undid the lantern cautiously — oh, so cautiously — cautiously (for the hinges creaked) —",
+          "textZhTW": "當我把頭完全探進房裡後，便開始非常、非常小心謹慎地稍稍打開提燈蓋（如果不夠小心，提燈蓋的絞鍊就會發出咯吱咯吱的聲響），",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 53,
+          "readingSpeedCharsPerSec": 5.1,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-11",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 11,
+          "startMs": 187223,
+          "endMs": 196014,
+          "durationMs": 8791,
+          "textEn": "I undid it just so much that a single thin ray fell upon the vulture eye.",
+          "textZhTW": "好讓一縷微光落在那隻禿鷹般的眼睛上……",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 17,
+          "readingSpeedCharsPerSec": 1.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-12",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 12,
+          "startMs": 196014,
+          "endMs": 202796,
+          "durationMs": 6782,
+          "textEn": "And this I did for seven long nights — every night just at midnight — but I found the eye always closed;",
+          "textZhTW": "連續七天、每天午夜12點，我都重複做著這件事，但那隻禿鷹般的眼睛卻從未睜開，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 34,
+          "readingSpeedCharsPerSec": 5,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-13",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 13,
+          "startMs": 202796,
+          "endMs": 212746,
+          "durationMs": 9950,
+          "textEn": "and so it was impossible to do the work; for it was not the old man who vexed me, but his Evil Eye.",
+          "textZhTW": "讓我根本無從下手，因為我想對付的是那隻惡毒的眼珠子，而不是熟睡中的慈祥老人。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 35,
+          "readingSpeedCharsPerSec": 3.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-14",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 14,
+          "startMs": 212746,
+          "endMs": 218370,
+          "durationMs": 5624,
+          "textEn": "And every morning, when the day broke, I went boldly into the chamber,",
+          "textZhTW": "等到隔天天一亮，我就會鼓起勇氣直接走進老人房裡，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 22,
+          "readingSpeedCharsPerSec": 3.9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-15",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 15,
+          "startMs": 218370,
+          "endMs": 227455,
+          "durationMs": 9085,
+          "textEn": "and spoke courageously to him, calling him by name in a hearty tone, and inquiring how he had passed the night.",
+          "textZhTW": "和他說話，誠懇地叫他的名字，問他前一晚睡得好不好。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 22,
+          "readingSpeedCharsPerSec": 2.4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-02-line-001-cue-16",
+          "unitId": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "sceneOrder": 2,
+          "order": 16,
+          "startMs": 227455,
+          "endMs": 240000,
+          "durationMs": 12545,
+          "textEn": "So you see he would have been a very profound old man, indeed, to suspect that every night, just at twelve, I looked in upon him while he slept.",
+          "textZhTW": "我是如此虛偽而鎮定地面對他，老人當然也同樣誠懇相對。如果說，他其實一直都知道我在夜半時偷窺他，那他也未免太鎮定、太深不可測了吧！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 58,
+          "readingSpeedCharsPerSec": 4.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "order": 3,
+      "titleZhTW": "第八夜",
+      "startMs": 240000,
+      "endMs": 325000,
+      "durationMs": 85000,
+      "cueCount": 11,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 11,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "timing-estimate",
+        "translation-paraphrase"
+      ],
+      "cues": [
+        {
+          "id": "scene-03-line-001-cue-01",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 1,
+          "startMs": 240000,
+          "endMs": 249041,
+          "durationMs": 9041,
+          "textEn": "Upon the eighth night I was more than usually cautious in opening the door. A watch’s minute hand moves more quickly than did mine.",
+          "textZhTW": "到了第八天的夜晚，我開門鎖的技巧愈發純熟了。我的動作小心謹慎，可是比手錶分針移動的速度還要慢，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 43,
+          "readingSpeedCharsPerSec": 4.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-02",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 2,
+          "startMs": 249041,
+          "endMs": 257805,
+          "durationMs": 8764,
+          "textEn": "Never before that night had I felt the extent of my own powers — of my sagacity. I could scarcely contain my feelings of triumph.",
+          "textZhTW": "我從沒想過自己可以把這種躡手躡腳的機伶潛能發揮到如此極致，我心中在狂喜、在歡呼，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 37,
+          "readingSpeedCharsPerSec": 4.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-03",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 3,
+          "startMs": 257805,
+          "endMs": 267123,
+          "durationMs": 9318,
+          "textEn": "To think that there I was, opening the door, little by little, and he not even to dream of my secret deeds or thoughts.",
+          "textZhTW": "簡直抑制不住，很想狂笑出來！只要想到我正一步步打開老人的房門，而老人對我的祕密行動及念頭卻渾然不知，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 46,
+          "readingSpeedCharsPerSec": 4.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-04",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 4,
+          "startMs": 267123,
+          "endMs": 277559,
+          "durationMs": 10436,
+          "textEn": "I fairly chuckled at the idea; and perhaps he heard me; for he moved on the bed suddenly, as if startled.",
+          "textZhTW": "我就忍不住竊笑了起來。然而，可能因為聽到我的笑聲，老人忽然驚動了一下。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 3,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-05",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 5,
+          "startMs": 277559,
+          "endMs": 282945,
+          "durationMs": 5386,
+          "textEn": "Now you may think that I drew back — but no. His room was as black as pitch with the thick darkness,",
+          "textZhTW": "讀到這裡，你或許認為我會因此退縮回門外，然而，我並沒有。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 24,
+          "readingSpeedCharsPerSec": 4.5,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-06",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 6,
+          "startMs": 282945,
+          "endMs": 291986,
+          "durationMs": 9041,
+          "textEn": "(for the shutters were close fastened, through fear of robbers,) and so I knew that he could not see the opening of the door,",
+          "textZhTW": "老人的房間黑漆漆一片（為了怕盜匪入侵，百葉窗一律緊閉），因此我知道，他根本不可能看得見有人在開門，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 43,
+          "readingSpeedCharsPerSec": 4.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-001-cue-07",
+          "unitId": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 7,
+          "startMs": 291986,
+          "endMs": 295000,
+          "durationMs": 3014,
+          "textEn": "and I kept pushing it on steadily, steadily.",
+          "textZhTW": "我於是老神在在地繼續推開房門。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 14,
+          "readingSpeedCharsPerSec": 4.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-002-cue-01",
+          "unitId": "scene-03-line-002",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 1,
+          "startMs": 295000,
+          "endMs": 301667,
+          "durationMs": 6667,
+          "textEn": "I had my head in, and was about to open the lantern, when my thumb slipped upon the tin fastening,",
+          "textZhTW": "當我把頭探進房裡，正準備打開提燈蓋時，老人忽然從床上坐起，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 26,
+          "readingSpeedCharsPerSec": 3.9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-002-cue-02",
+          "unitId": "scene-03-line-002",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 2,
+          "startMs": 301667,
+          "endMs": 306000,
+          "durationMs": 4333,
+          "textEn": "and the old man sprang up in the bed, crying out — “Who’s there?”",
+          "textZhTW": "並大聲叫著：「是誰在那裡鬼鬼祟祟的？」",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 15,
+          "readingSpeedCharsPerSec": 3.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-003-cue-01",
+          "unitId": "scene-03-line-003",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 1,
+          "startMs": 306000,
+          "endMs": 316038,
+          "durationMs": 10038,
+          "textEn": "I kept quite still and said nothing. For a whole hour I did not move a muscle, and in the meantime I did not hear him lie down.",
+          "textZhTW": "忽然聽到老人大叫，我並不心慌，我靜止手邊的動作，保持沉靜。一個小時過去了，我連根汗毛都沒動過，老人也依舊維持坐姿，沒躺回床上。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 55,
+          "readingSpeedCharsPerSec": 5.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-03-line-003-cue-02",
+          "unitId": "scene-03-line-003",
+          "sceneId": "scene-03",
+          "sceneOrder": 3,
+          "order": 2,
+          "startMs": 316038,
+          "endMs": 325000,
+          "durationMs": 8962,
+          "textEn": "He was still sitting up in the bed listening; — just as I have done, night after night, hearkening to the death watches in the wall.",
+          "textZhTW": "他直挺挺地坐在床上，似乎想聽出些什麼細微的聲響，他這舉動我很了解，就如同我夜夜都在聆聽牆裡的蠹蟲啃蝕木頭一樣，蟲兒發出的咯咯聲響猶如死亡之聲，夜夜都在侵蝕我的靈魂、我的心。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 79,
+          "readingSpeedCharsPerSec": 8.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "order": 4,
+      "titleZhTW": "凝視與心跳",
+      "startMs": 325000,
+      "endMs": 506000,
+      "durationMs": 181000,
+      "cueCount": 19,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 11,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "timing-estimate",
+        "translation-paraphrase",
+        "zh-one-to-many"
+      ],
+      "cues": [
+        {
+          "id": "scene-04-line-001-cue-01",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 1,
+          "startMs": 325000,
+          "endMs": 334186,
+          "durationMs": 9186,
+          "textEn": "Presently I heard a slight groan, and I knew it was the groan of mortal terror. It was not a groan of pain or of grief — oh, no! —",
+          "textZhTW": "不一會兒，我聽到一聲很輕很輕的呻吟，那不是痛苦或悲傷的呻吟，我知道，那是臨死的恐懼呻吟。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 39,
+          "readingSpeedCharsPerSec": 4.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-02",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 2,
+          "startMs": 334186,
+          "endMs": 341297,
+          "durationMs": 7111,
+          "textEn": "it was the low stifled sound that arises from the bottom of the soul when overcharged with awe. I knew the sound well.",
+          "textZhTW": "呻吟聲相當低悶，像是打從靈魂深處發起顫來。我太清楚這種呻吟了！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 28,
+          "readingSpeedCharsPerSec": 3.9,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-03",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 3,
+          "startMs": 341297,
+          "endMs": 356433,
+          "durationMs": 15136,
+          "textEn": "Many a night, just at midnight, when all the world slept, it has welled up from my own bosom, deepening, with its dreadful echo, the terrors that distracted me.",
+          "textZhTW": "有多少個午夜，當全世界都已入睡，將死的恐懼感就開始爬上我的胸口，迸出恐怖的呻吟聲，回聲驚怖駭人，揮之不去；所以，我說我對這種呻吟聲再清楚也不過！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 64,
+          "readingSpeedCharsPerSec": 4.2,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-04",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 4,
+          "startMs": 356433,
+          "endMs": 361532,
+          "durationMs": 5099,
+          "textEn": "I say I knew it well. I knew what the old man felt, and pitied him, although I chuckled at heart.",
+          "textZhTW": "我真的知道老人心中的感受，而且打從心底同情他，不過儘管如此，我還是忍不住在心底竊笑。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 38,
+          "readingSpeedCharsPerSec": 7.5,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-05",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 5,
+          "startMs": 361532,
+          "endMs": 370626,
+          "durationMs": 9094,
+          "textEn": "I knew that he had been lying awake ever since the first slight noise, when he had turned in the bed.",
+          "textZhTW": "我知道他從聽到我竊笑的聲音開始，就一直醒著不敢睡，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 23,
+          "readingSpeedCharsPerSec": 2.5,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-06",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 6,
+          "startMs": 370626,
+          "endMs": 379085,
+          "durationMs": 8459,
+          "textEn": "His fears had been ever since growing upon him. He had been trying to fancy them causeless, but could not.",
+          "textZhTW": "他心中的恐懼不斷擴大，幻想這一切都是他自己嚇自己，",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 23,
+          "readingSpeedCharsPerSec": 2.7,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-07",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 7,
+          "startMs": 379085,
+          "endMs": 392951,
+          "durationMs": 13866,
+          "textEn": "He had been saying to himself — “It is nothing but the wind in the chimney — it is only a mouse crossing the floor,” or “it is merely a cricket which has made a single chirp.”",
+          "textZhTW": "他對自己說：「那個怪聲，不過是風吹過煙囪所發出、不過是老鼠穿越地板時所發出、不過是蟋蟀發出的唧唧聲罷了。」",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 46,
+          "readingSpeedCharsPerSec": 3.3,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-08",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 8,
+          "startMs": 392951,
+          "endMs": 399049,
+          "durationMs": 6098,
+          "textEn": "Yes, he has been trying to comfort himself with these suppositions: but he had found all in vain. All in vain;",
+          "textZhTW": "老人試著用這些假想來使自已寬心、好過一點，然而，還是沒有用。沒錯，這種粉飾太平的假想一點用也沒有！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 43,
+          "readingSpeedCharsPerSec": 7.1,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-09",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 9,
+          "startMs": 399049,
+          "endMs": 408084,
+          "durationMs": 9035,
+          "textEn": "because Death, in approaching him had stalked with his black shadow before him, and enveloped the victim.",
+          "textZhTW": "因為死神已經來臨，祂正拖著黑色的身影悄悄靠近，死亡的氛圍已包圍了老人。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 32,
+          "readingSpeedCharsPerSec": 3.5,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-001-cue-10",
+          "unitId": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 10,
+          "startMs": 408084,
+          "endMs": 417000,
+          "durationMs": 8916,
+          "textEn": "And it was the mournful influence of the unperceived shadow that caused him to feel — although he neither saw nor heard — to feel the presence of my head within the room.",
+          "textZhTW": "縱使老人看不見也聽不到任何聲音，但他仍感覺到了我從門縫間伸出的頭，是的，他已嗅出死亡將至的陰慘氣息。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 46,
+          "readingSpeedCharsPerSec": 5.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-04-line-002-cue-01",
+          "unitId": "scene-04-line-002",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 1,
+          "startMs": 417000,
+          "endMs": 430076,
+          "durationMs": 13076,
+          "textEn": "When I had waited a long time, very patiently, without hearing him lie down, I resolved to open a little — a very, very little crevice in the lantern.",
+          "textZhTW": "我耐心地等了很長一段時間，還是沒聽見老人再次躺回床上的聲音，我因而決定讓提燈透出很細微、很細微的光線。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 47,
+          "readingSpeedCharsPerSec": 3.6,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-002-cue-02",
+          "unitId": "scene-04-line-002",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 2,
+          "startMs": 430076,
+          "endMs": 438387,
+          "durationMs": 8311,
+          "textEn": "So I opened it — you cannot imagine how stealthily, stealthily — until, at length a single dim ray, like the thread of the spider,",
+          "textZhTW": "我小心翼翼地打開提燈蓋（你根本無法想像我的動作有多輕巧），我只開了一小方縫隙，提燈於是射出一道蜘蛛絲般的微弱光線，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 52,
+          "readingSpeedCharsPerSec": 6.3,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-002-cue-03",
+          "unitId": "scene-04-line-002",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 3,
+          "startMs": 438387,
+          "endMs": 443000,
+          "durationMs": 4613,
+          "textEn": "shot from out the crevice and fell upon the vulture eye.",
+          "textZhTW": "我試著調整角度，讓這微光落在那隻禿鷹般的眼睛上。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 22,
+          "readingSpeedCharsPerSec": 4.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-003-cue-01",
+          "unitId": "scene-04-line-003",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 1,
+          "startMs": 443000,
+          "endMs": 452090,
+          "durationMs": 9090,
+          "textEn": "It was open — wide, wide open — and I grew furious as I gazed upon it. I saw it with perfect distinctness —",
+          "textZhTW": "那隻眼睜著！那隻禿鷹般的眼睛是睜開的，睜得很大、很大！我愈凝望，心中就愈發暴怒生氣。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 36,
+          "readingSpeedCharsPerSec": 4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-003-cue-02",
+          "unitId": "scene-04-line-003",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 2,
+          "startMs": 452090,
+          "endMs": 459881,
+          "durationMs": 7791,
+          "textEn": "all a dull blue, with a hideous veil over it that chilled the very marrow in my bones;",
+          "textZhTW": "那顆蒙上薄霧一般的淡藍色眼珠，在我眼前愈發清晰地睜大著，我打從心底發出冷顫，全身的骨血都因害怕而凍結。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 47,
+          "readingSpeedCharsPerSec": 6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-003-cue-03",
+          "unitId": "scene-04-line-003",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 3,
+          "startMs": 459881,
+          "endMs": 472000,
+          "durationMs": 12119,
+          "textEn": "but I could see nothing else of the old man’s face or person: for I had directed the ray as if by instinct, precisely upon the damned spot.",
+          "textZhTW": "我直覺地將光源射向老人的眼睛，只管鎖定那顆該死的眼珠，其他一概不管。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 2.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-004-cue-01",
+          "unitId": "scene-04-line-004",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 1,
+          "startMs": 472000,
+          "endMs": 481444,
+          "durationMs": 9444,
+          "textEn": "And now have I not told you that what you mistake for madness is but over acuteness of the senses? —",
+          "textZhTW": "我不是告訴過你，別錯把我當瘋子看待嗎？瘋子怎可能有如此敏銳的感官知覺呢？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 33,
+          "readingSpeedCharsPerSec": 3.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-004-cue-02",
+          "unitId": "scene-04-line-004",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 2,
+          "startMs": 481444,
+          "endMs": 491945,
+          "durationMs": 10501,
+          "textEn": "now, I say, there came to my ears a low, dull, quick sound, such as a watch makes when enveloped in cotton.",
+          "textZhTW": "此刻，我的耳邊響起一連串短促、低悶的聲音，那聲音就像手錶被棉布蓋住後，發出的悶悶滴答聲。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 39,
+          "readingSpeedCharsPerSec": 3.7,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-04-line-004-cue-03",
+          "unitId": "scene-04-line-004",
+          "sceneId": "scene-04",
+          "sceneOrder": 4,
+          "order": 3,
+          "startMs": 491945,
+          "endMs": 506000,
+          "durationMs": 14055,
+          "textEn": "I knew that sound well, too. It was the beating of the old man’s heart. It increased my fury, as the beating of a drum stimulates the soldier into courage.",
+          "textZhTW": "關於這聲音的來歷，我也知之甚詳，沒錯，這正是老人的心跳聲，這聲音猶如激勵戰士鬥志的鼕鼕戰鼓一般，暴怒地激發著我行動！行動！",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 54,
+          "readingSpeedCharsPerSec": 3.8,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "order": 5,
+      "titleZhTW": "行凶",
+      "startMs": 506000,
+      "endMs": 639000,
+      "durationMs": 133000,
+      "cueCount": 14,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 13,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "timing-estimate",
+        "translation-paraphrase",
+        "zh-one-to-many"
+      ],
+      "cues": [
+        {
+          "id": "scene-05-line-001-cue-01",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 1,
+          "startMs": 506000,
+          "endMs": 520293,
+          "durationMs": 14293,
+          "textEn": "But even yet I refrained and kept still. I scarcely breathed. I held the lantern motionless. I tried how steadily I could maintain the ray upon the eye.",
+          "textZhTW": "我終究還是克制住了行凶的欲望，並保持鎮靜不動，連大氣都不敢喘。我一動也不動地拿著提燈，試著一直將光束對準那隻禿鷹般的眼。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 55,
+          "readingSpeedCharsPerSec": 3.8,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-02",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 2,
+          "startMs": 520293,
+          "endMs": 528897,
+          "durationMs": 8604,
+          "textEn": "Meantime the hellish tattoo of the heart increased. It grew quicker and quicker, and louder and louder every instant.",
+          "textZhTW": "同一時間，那戰鼓般的心跳聲也愈發大聲地響著，它愈跳愈快、愈跳愈大聲，一刻也不停。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 35,
+          "readingSpeedCharsPerSec": 4.1,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-03",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 3,
+          "startMs": 528897,
+          "endMs": 539128,
+          "durationMs": 10231,
+          "textEn": "The old man’s terror must have been extreme! It grew louder, I say, louder every moment! — do you mark me well?",
+          "textZhTW": "老人一定是極度地驚恐，才會發出如此大的心跳聲吧，這心跳真的愈跳愈大聲……你能體會我所感覺的一切嗎？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 44,
+          "readingSpeedCharsPerSec": 4.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-04",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 4,
+          "startMs": 539128,
+          "endMs": 544487,
+          "durationMs": 5359,
+          "textEn": "I have told you that I am nervous: so I am.",
+          "textZhTW": "我早說過我是個神經緊張的人，這可一點不假！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 19,
+          "readingSpeedCharsPerSec": 3.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-05",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 5,
+          "startMs": 544487,
+          "endMs": 558128,
+          "durationMs": 13641,
+          "textEn": "And now at the dead hour of the night, amid the dreadful silence of that old house, so strange a noise as this excited me to uncontrollable terror.",
+          "textZhTW": "在這萬籟俱寂的深夜，老宅也陷入一片死寂，但詭異的心跳聲卻使我不能自已地驚恐害怕著。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 38,
+          "readingSpeedCharsPerSec": 2.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-06",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 6,
+          "startMs": 558128,
+          "endMs": 568846,
+          "durationMs": 10718,
+          "textEn": "Yet, for some minutes longer I refrained and stood still. But the beating grew louder, louder! I thought the heart must burst.",
+          "textZhTW": "接下來的幾分鐘，我又試著鎮定下來、靜止不動，但還是沒有用，老人的心跳仍舊愈跳愈大聲，我想，他的心臟一定就要爆炸了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 50,
+          "readingSpeedCharsPerSec": 4.7,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-07",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 7,
+          "startMs": 568846,
+          "endMs": 579077,
+          "durationMs": 10231,
+          "textEn": "And now a new anxiety seized me — the sound would be heard by a neighbor! The old man’s hour had come!",
+          "textZhTW": "而且，此刻我的心中又浮起另一層焦慮，那就是再這樣下去，老人巨大的心跳聲一定會被鄰居聽見！就是現在，老人領死吧！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 49,
+          "readingSpeedCharsPerSec": 4.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-08",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 8,
+          "startMs": 579077,
+          "endMs": 588333,
+          "durationMs": 9256,
+          "textEn": "With a loud yell, I threw open the lantern and leaped into the room. He shrieked once — once only.",
+          "textZhTW": "我大叫一聲，把燈完全打亮，跳進他的房裡；老人尖叫了一聲，僅僅這麼一聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 30,
+          "readingSpeedCharsPerSec": 3.2,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-09",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 9,
+          "startMs": 588333,
+          "endMs": 601487,
+          "durationMs": 13154,
+          "textEn": "In an instant I dragged him to the floor, and pulled the heavy bed over him. I then smiled gaily, to find the deed so far done.",
+          "textZhTW": "我立刻把老人從床上拖到地上，再用厚重的床墊悶住他；完成了殺人計畫，我開心得意地笑了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 38,
+          "readingSpeedCharsPerSec": 2.9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-10",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 10,
+          "startMs": 601487,
+          "endMs": 614154,
+          "durationMs": 12667,
+          "textEn": "But, for many minutes, the heart beat on with a muffled sound. This, however, did not vex me; it would not be heard through the wall.",
+          "textZhTW": "但老人的心跳聲卻隔著床墊，又悶悶地跳了好幾分鐘；不過，這並不困擾我，因為隔著床墊，心跳聲不致穿透牆壁被人聽見。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 49,
+          "readingSpeedCharsPerSec": 3.9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-11",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 11,
+          "startMs": 614154,
+          "endMs": 618538,
+          "durationMs": 4384,
+          "textEn": "At length it ceased. The old man was dead.",
+          "textZhTW": "終於，該死的心跳聲停止了，老人死去了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 16,
+          "readingSpeedCharsPerSec": 3.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-12",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 12,
+          "startMs": 618538,
+          "endMs": 625359,
+          "durationMs": 6821,
+          "textEn": "I removed the bed and examined the corpse. Yes, he was stone, stone dead.",
+          "textZhTW": "我搬開床墊，好好檢查屍體一番，是的，他像石頭一樣動也不動了，他真的死了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 4.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-13",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 13,
+          "startMs": 625359,
+          "endMs": 635590,
+          "durationMs": 10231,
+          "textEn": "I placed my hand upon the heart and held it there many minutes. There was no pulsation. He was stone dead.",
+          "textZhTW": "我伸出手，擱在老人的心窩上方，靜止了好幾分鐘，確定心跳完全停了，他是真的死了。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 34,
+          "readingSpeedCharsPerSec": 3.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-05-line-001-cue-14",
+          "unitId": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "sceneOrder": 5,
+          "order": 14,
+          "startMs": 635590,
+          "endMs": 639000,
+          "durationMs": 3410,
+          "textEn": "His eye would trouble me no more.",
+          "textZhTW": "他那禿鷹般的眼將再也折磨不了我！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 15,
+          "readingSpeedCharsPerSec": 4.4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "order": 6,
+      "titleZhTW": "藏屍",
+      "startMs": 639000,
+      "endMs": 696000,
+      "durationMs": 57000,
+      "cueCount": 5,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 2,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "content-warning",
+        "timing-estimate",
+        "translation-paraphrase"
+      ],
+      "cues": [
+        {
+          "id": "scene-06-line-001-cue-01",
+          "unitId": "scene-06-line-001",
+          "sceneId": "scene-06",
+          "sceneOrder": 6,
+          "order": 1,
+          "startMs": 639000,
+          "endMs": 650556,
+          "durationMs": 11556,
+          "textEn": "If still you think me mad, you will think so no longer when I describe the wise precautions I took for the concealment of the body.",
+          "textZhTW": "如果你到現在還認為我是瘋子，那麼，等你聽完我是何等聰明地藏匿屍體之後，你就不會再這麼認為啦！",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 42,
+          "readingSpeedCharsPerSec": 3.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "content-warning",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-06-line-001-cue-02",
+          "unitId": "scene-06-line-001",
+          "sceneId": "scene-06",
+          "sceneOrder": 6,
+          "order": 2,
+          "startMs": 650556,
+          "endMs": 663000,
+          "durationMs": 12444,
+          "textEn": "The night waned, and I worked hastily, but in silence. First of all I dismembered the corpse. I cut off the head and the arms and the legs.",
+          "textZhTW": "夜愈來愈深，我倉促但安靜地處置老人的屍體；第一步，就是肢解屍體，我切下了他的頭部和四肢。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 39,
+          "readingSpeedCharsPerSec": 3.1,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "content-warning",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-06-line-002-cue-01",
+          "unitId": "scene-06-line-002",
+          "sceneId": "scene-06",
+          "sceneOrder": 6,
+          "order": 1,
+          "startMs": 663000,
+          "endMs": 670903,
+          "durationMs": 7903,
+          "textEn": "I then took up three planks from the flooring of the chamber, and deposited all between the scantlings.",
+          "textZhTW": "接著，我從老人的房間地板撬起三塊木板，把肢解後的屍塊全都丟進木頭地板的夾層，然後再把這三塊木板聰明巧妙地填回去，如此一來，便無人能看出地板下藏著屍體，哈！",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 70,
+          "readingSpeedCharsPerSec": 8.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "content-warning",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-06-line-002-cue-02",
+          "unitId": "scene-06-line-002",
+          "sceneId": "scene-06",
+          "sceneOrder": 6,
+          "order": 2,
+          "startMs": 670903,
+          "endMs": 681721,
+          "durationMs": 10818,
+          "textEn": "I then replaced the boards so cleverly, so cunningly, that no human eye — not even his — could have detected any thing wrong.",
+          "textZhTW": "即使是那隻禿鷹般的眼也看不出來。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 15,
+          "readingSpeedCharsPerSec": 1.4,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "content-warning",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-06-line-002-cue-03",
+          "unitId": "scene-06-line-002",
+          "sceneId": "scene-06",
+          "sceneOrder": 6,
+          "order": 3,
+          "startMs": 681721,
+          "endMs": 696000,
+          "durationMs": 14279,
+          "textEn": "There was nothing to wash out — no stain of any kind — no blood-spot whatever. I had been too wary for that. A tub had caught all — ha! ha!",
+          "textZhTW": "地板上並未留下任何血跡污漬，關於這一點，我不得不稱讚自己的聰明謹慎，我是在浴缸裡肢解屍體，一切污漬痕跡全都被沖刷得一乾二淨，這一切都太完美了，可不是嗎？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 69,
+          "readingSpeedCharsPerSec": 4.8,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "content-warning",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "order": 7,
+      "titleZhTW": "警方來訪",
+      "startMs": 696000,
+      "endMs": 820000,
+      "durationMs": 124000,
+      "cueCount": 14,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 12,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "display-time-extended",
+        "timing-estimate",
+        "translation-paraphrase"
+      ],
+      "cues": [
+        {
+          "id": "scene-07-line-001-cue-01",
+          "unitId": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 1,
+          "startMs": 696000,
+          "endMs": 703663,
+          "durationMs": 7663,
+          "textEn": "When I had made an end of these labors, it was four o ‘clock — still dark as midnight.",
+          "textZhTW": "處置完屍體已是清晨四點鐘，夜色仍舊深沉漆黑。當時鐘敲起整點四點的鐘聲，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 32,
+          "readingSpeedCharsPerSec": 4.2,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-001-cue-02",
+          "unitId": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 2,
+          "startMs": 703663,
+          "endMs": 709624,
+          "durationMs": 5961,
+          "textEn": "As the bell sounded the hour, there came a knocking at the street door.",
+          "textZhTW": "大門也傳來了敲門聲。我輕鬆地下樓開了門，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 18,
+          "readingSpeedCharsPerSec": 3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-001-cue-03",
+          "unitId": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 3,
+          "startMs": 709624,
+          "endMs": 716861,
+          "durationMs": 7237,
+          "textEn": "I went down to open it with a light heart, — for what had I now to fear?",
+          "textZhTW": "畢竟，我已處理好了一切，還有什麼好怕的呢？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 18,
+          "readingSpeedCharsPerSec": 2.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-001-cue-04",
+          "unitId": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 4,
+          "startMs": 716861,
+          "endMs": 727931,
+          "durationMs": 11070,
+          "textEn": "There entered three men, who introduced themselves, with perfect suavity, as officers of the police. A shriek had been heard by a neighbor during the night;",
+          "textZhTW": "訪客是三位警官，他們十分客氣有禮地介紹著自己，並且說明之所以登門盤查，是因為隔壁鄰居在夜裡聽見了尖叫聲，",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 48,
+          "readingSpeedCharsPerSec": 4.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-001-cue-05",
+          "unitId": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 5,
+          "startMs": 727931,
+          "endMs": 739000,
+          "durationMs": 11069,
+          "textEn": "suspicion of foul play had been aroused; information had been lodged at the police office, and they (the officers) had been deputed to search the premises.",
+          "textZhTW": "懷疑可能有人遭到謀殺，因而馬上向警方報案，他們三位於是奉命前來調查。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 2.8,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002-cue-01",
+          "unitId": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 1,
+          "startMs": 739000,
+          "endMs": 749036,
+          "durationMs": 10036,
+          "textEn": "I smiled, — for what had I to fear? I bade the gentlemen welcome. The shriek, I said, was my own in a dream.",
+          "textZhTW": "聽了警官們的來意，我微笑以對，畢竟，我已處理好了一切，還有什麼好怕的呢？",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 3.1,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002-cue-02",
+          "unitId": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 2,
+          "startMs": 749036,
+          "endMs": 756592,
+          "durationMs": 7556,
+          "textEn": "The old man, I mentioned, was absent in the country. I took my visitors all over the house.",
+          "textZhTW": "我對他們說，那個尖叫聲應該是我自己在睡夢中發出的；至於和我一塊兒同住的老人，他目前人並不在國內。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 44,
+          "readingSpeedCharsPerSec": 5.8,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002-cue-03",
+          "unitId": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 3,
+          "startMs": 756592,
+          "endMs": 766055,
+          "durationMs": 9463,
+          "textEn": "I bade them search — search well. I led them, at length, to his chamber. I showed them his treasures, secure, undisturbed.",
+          "textZhTW": "我帶著訪客巡視整棟房子，並請他們儘管仔細搜查。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 21,
+          "readingSpeedCharsPerSec": 2.2,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002-cue-04",
+          "unitId": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 4,
+          "startMs": 766055,
+          "endMs": 775218,
+          "durationMs": 9163,
+          "textEn": "In the enthusiasm of my confidence, I brought chairs into the room, and desired them here to rest from their fatigues,",
+          "textZhTW": "最後，我帶他們來到老人的房間，確認老人的金銀財寶安全無虞，絲毫沒有被人碰過的痕跡。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 37,
+          "readingSpeedCharsPerSec": 4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002-cue-05",
+          "unitId": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 5,
+          "startMs": 775218,
+          "endMs": 787000,
+          "durationMs": 11782,
+          "textEn": "while I myself, in the wild audacity of my perfect triumph, placed my own seat upon the very spot beneath which reposed the corpse of the victim.",
+          "textZhTW": "出於對自己殺人及毀屍滅跡手法的滿滿自信，我甚至熱情地拿了幾張椅子到老人房裡，請警官們坐下來歇歇腿，我則像是宣告大勝利一般，毫無所懼地坐在屍體藏匿處正上方。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 72,
+          "readingSpeedCharsPerSec": 6.1,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-003-cue-01",
+          "unitId": "scene-07-line-003",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 1,
+          "startMs": 787000,
+          "endMs": 795938,
+          "durationMs": 8938,
+          "textEn": "The officers were satisfied. My manner had convinced them. I was singularly at ease. They sat, and while I answered cheerily, they chatted of familiar things.",
+          "textZhTW": "我的舉止神態一派輕鬆自在，讓警官們對我不疑有他，這也使我更感到放心。他們坐著閒聊了起來，我則是開心地搭著腔。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 49,
+          "readingSpeedCharsPerSec": 5.5,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-003-cue-02",
+          "unitId": "scene-07-line-003",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 2,
+          "startMs": 795938,
+          "endMs": 808018,
+          "durationMs": 12080,
+          "textEn": "But, ere long, I felt myself getting pale and wished them gone. My head ached, and I fancied a ringing in my ears: but still they sat and still chatted.",
+          "textZhTW": "但不一會兒，我開始感到面色發白，很希望他們趕緊離開。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 23,
+          "readingSpeedCharsPerSec": 1.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        },
+        {
+          "id": "scene-07-line-003-cue-03",
+          "unitId": "scene-07-line-003",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 3,
+          "startMs": 808018,
+          "endMs": 812796,
+          "durationMs": 4778,
+          "textEn": "The ringing became more distinct: — it continued and became more distinct: I talked more freely to get rid of the feeling:",
+          "textZhTW": "接著，我感到頭痛，而且覺得耳朵裡好像有聲音「砰砰」作響，然而，警官們聊得正開心，絲毫沒有要離開的意思。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 43,
+          "readingSpeedCharsPerSec": 9,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "display-time-extended",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。",
+            "繁中閱讀速度約 16.6 字／秒，超過 13 字／秒上限，字幕可能看不完。",
+            "顯示時間自動延長 2193 ms（借用後續空白間隔，降低繁中閱讀速度至 9 字／秒以下）；繁中文字未更動，保留擬聲詞與戲劇化補語。"
+          ]
+        },
+        {
+          "id": "scene-07-line-003-cue-04",
+          "unitId": "scene-07-line-003",
+          "sceneId": "scene-07",
+          "sceneOrder": 7,
+          "order": 4,
+          "startMs": 812796,
+          "endMs": 820000,
+          "durationMs": 7204,
+          "textEn": "but it continued and gained definitiveness — until, at length, I found that the noise was not within my ears.",
+          "textZhTW": "耳朵的「砰砰」聲愈來愈清晰，我便故意大聲恣意地說著話，想用說話聲掩蓋過「砰砰」聲；但「砰砰」聲仍一直存在，揮之不去，最後，我發現這聲音並非來自我的耳朵。",
+          "zhAlignment": "estimated-proportional",
+          "zhReviewRequired": true,
+          "zhReadingChars": 63,
+          "readingSpeedCharsPerSec": 8.7,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分依字數比例估算，需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "order": 8,
+      "titleZhTW": "崩潰招供",
+      "startMs": 820000,
+      "endMs": 972150,
+      "durationMs": 152150,
+      "cueCount": 18,
+      "startBoundaryConfidence": "high",
+      "endBoundaryConfidence": "high",
+      "timingConfidence": "high",
+      "cueConfidenceMin": "low",
+      "lowCueCount": 14,
+      "reviewStatus": "needs-listening",
+      "reviewFlags": [
+        "display-time-extended",
+        "ending-dialogue",
+        "timing-estimate",
+        "translation-paraphrase",
+        "zh-one-to-many"
+      ],
+      "cues": [
+        {
+          "id": "scene-08-line-001-cue-01",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 1,
+          "startMs": 820000,
+          "endMs": 829970,
+          "durationMs": 9970,
+          "textEn": "No doubt I now grew very pale; — but I talked more fluently, and with a heightened voice.",
+          "textZhTW": "無疑地，我的臉色一定變得非常蒼白，但我卻更加高談闊論，想壓制住「砰砰」聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 31,
+          "readingSpeedCharsPerSec": 3.1,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-02",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 2,
+          "startMs": 829970,
+          "endMs": 833487,
+          "durationMs": 3517,
+          "textEn": "Yet the sound increased — and what could I do?",
+          "textZhTW": "沒想到，這不知來自何方的「砰砰」聲愈來愈大聲，我到底該如何是好？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 27,
+          "readingSpeedCharsPerSec": 7.7,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-03",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 3,
+          "startMs": 833487,
+          "endMs": 844976,
+          "durationMs": 11489,
+          "textEn": "It was a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton.",
+          "textZhTW": "這聲音聽起來像是——一連串短促、低悶的聲音，就像手錶被棉布蓋住後，發出的悶悶滴答聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 36,
+          "readingSpeedCharsPerSec": 3.1,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "medium",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-04",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 4,
+          "startMs": 844976,
+          "endMs": 852844,
+          "durationMs": 7868,
+          "textEn": "I gasped for breath — and yet the officers heard it not.",
+          "textZhTW": "我的天啊！這「砰砰」聲是老人的心跳聲！我趕緊深呼吸，試著鎮定下來；幸好，警官們似乎還沒聽見這心跳聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 42,
+          "readingSpeedCharsPerSec": 5.3,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-05",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 5,
+          "startMs": 852844,
+          "endMs": 859295,
+          "durationMs": 6451,
+          "textEn": "I talked more quickly — more vehemently; but the noise steadily increased.",
+          "textZhTW": "我開始像連珠炮似地，話愈說愈快，愈說愈慷慨激昂，但還是蓋不掉這該死的心跳聲，而且它似乎愈跳愈大聲、愈跳愈大聲……。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 49,
+          "readingSpeedCharsPerSec": 7.6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-06",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 6,
+          "startMs": 859295,
+          "endMs": 870439,
+          "durationMs": 11144,
+          "textEn": "I arose and argued about trifles, in a high key and with violent gesticulations; but the noise steadily increased.",
+          "textZhTW": "言談中，我開始為一些芝麻蒜皮的話題感到惱怒，激動地用高分貝聲調爭論著，還連手帶腳地比劃做手勢，但這心跳聲依舊存在，而且愈跳愈大聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 59,
+          "readingSpeedCharsPerSec": 5.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-07",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 7,
+          "startMs": 870439,
+          "endMs": 876439,
+          "durationMs": 6000,
+          "textEn": "Why would they not be gone?",
+          "textZhTW": "我已經對這一切感到厭煩、感到相當不快了，我的情緒變得如此暴怒，就是在對警官們下逐客令，為何他們還不是識相點，趕緊離開呢？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 54,
+          "readingSpeedCharsPerSec": 9,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "display-time-extended",
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。",
+            "繁中閱讀速度約 15.3 字／秒，超過 13 字／秒上限，字幕可能看不完。",
+            "顯示時間自動延長 2481 ms（借用後續空白間隔，降低繁中閱讀速度至 9 字／秒以下）；繁中文字未更動，保留擬聲詞與戲劇化補語。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-08",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 8,
+          "startMs": 876439,
+          "endMs": 889207,
+          "durationMs": 12768,
+          "textEn": "I paced the floor to and fro with heavy strides, as if excited to fury by the observations of the men — but the noise steadily increased.",
+          "textZhTW": "我大踏步地在地板上來回走動，想讓警官們認為我和他們話不投機，而且對他們的某些觀點相當不高興，想暗示該結束這場聊天會了。但無論我怎麼做，客人還是賴著不走，而那天殺的心跳聲則愈跳愈大聲、愈跳愈大聲。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 89,
+          "readingSpeedCharsPerSec": 7,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-09",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 9,
+          "startMs": 889207,
+          "endMs": 892726,
+          "durationMs": 3519,
+          "textEn": "Oh God! what could I do?",
+          "textZhTW": "喔！天啊，我到底該怎麼辦才好？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 12,
+          "readingSpeedCharsPerSec": 3.4,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-10",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 10,
+          "startMs": 892726,
+          "endMs": 910907,
+          "durationMs": 18181,
+          "textEn": "I foamed — I raved — I swore! I swung the chair upon which I had been sitting, and grated it upon the boards, but the noise arose over all and continually increased.",
+          "textZhTW": "我開始生氣地說話，口沫四濺、語無倫次、大聲喊叫、詛咒、罵髒話樣樣都來，甚至還搖晃起我的椅子，讓它摩擦地板，發出咯吱咯吱聲；然而，還是沒有用，那心跳聲仍然蓋過一切聲響，而且持續升高。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 77,
+          "readingSpeedCharsPerSec": 4.2,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-11",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 11,
+          "startMs": 910907,
+          "endMs": 914382,
+          "durationMs": 3475,
+          "textEn": "It grew louder — louder — louder!",
+          "textZhTW": "它變得——愈來愈大聲——愈來愈大聲了！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 14,
+          "readingSpeedCharsPerSec": 4,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-12",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 12,
+          "startMs": 914382,
+          "endMs": 918532,
+          "durationMs": 4150,
+          "textEn": "And still the men chatted pleasantly, and smiled.",
+          "textZhTW": "但奇怪的是，這些警官為何能夠若無其事一般，繼續談笑風生呢？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 26,
+          "readingSpeedCharsPerSec": 6.3,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-13",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 13,
+          "startMs": 918532,
+          "endMs": 924397,
+          "durationMs": 5865,
+          "textEn": "Was it possible they heard not? Almighty God! — no, no!",
+          "textZhTW": "這天殺的心跳聲跳動得如此大聲，他們怎麼可能沒聽見？喔，我的老天哪，難道是我瘋了不成？",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 37,
+          "readingSpeedCharsPerSec": 6.3,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-14",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 14,
+          "startMs": 924397,
+          "endMs": 936713,
+          "durationMs": 12316,
+          "textEn": "They heard! — they suspected! — they knew! — they were making a mockery of my horror! — this I thought, and this I think.",
+          "textZhTW": "不，不可能，他們一定聽見了心跳聲，他們於是懷疑起我來了，他們全都知道了，他們裝模作樣，為的就是嘲笑我、作弄我，他們一定是想看我被恐懼吞沒的樣子——而且，我至今都還這麼認為。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 74,
+          "readingSpeedCharsPerSec": 6,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-15",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 15,
+          "startMs": 936713,
+          "endMs": 949650,
+          "durationMs": 12937,
+          "textEn": "But anything was better than this agony! Anything was more tolerable than this derision! I could bear those hypocritical smiles no longer!",
+          "textZhTW": "我不想跟他們諜對諜玩下去了，我再也不要承受這種精神折磨、忍受這種嘲笑作弄了，我再也受不了他們那虛偽的笑容了！",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 50,
+          "readingSpeedCharsPerSec": 3.9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "low",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-16",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 16,
+          "startMs": 949650,
+          "endMs": 957236,
+          "durationMs": 7586,
+          "textEn": "I felt that I must scream or die! — and now — again! — hark!",
+          "textZhTW": "我快崩潰了，再不大聲叫出來，我就會死掉。",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 17,
+          "readingSpeedCharsPerSec": 2.2,
+          "readingSpeedFlag": null,
+          "timingSource": "silence-anchored",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。"
+          ]
+        },
+        {
+          "id": "scene-08-line-001-cue-17",
+          "unitId": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 17,
+          "startMs": 957236,
+          "endMs": 959570,
+          "durationMs": 2334,
+          "textEn": "louder! louder! louder! louder! —",
+          "textZhTW": "那心跳聲——你聽——愈來愈大聲——愈來愈大聲——愈來愈大聲——",
+          "zhAlignment": "manual-aligned",
+          "zhReviewRequired": false,
+          "zhReadingChars": 21,
+          "readingSpeedCharsPerSec": 9,
+          "readingSpeedFlag": null,
+          "timingSource": "mixed",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "display-time-extended",
+            "timing-estimate",
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。",
+            "繁中字幕切分為人工對位（cue-alignment.json），仍需確認顯示長度與斷句節奏。",
+            "繁中閱讀速度約 11.9 字／秒，高於建議的 10 字／秒，建議縮短或延長顯示。",
+            "顯示時間自動延長 570 ms（借用後續空白間隔，降低繁中閱讀速度至 9 字／秒以下）；繁中文字未更動，保留擬聲詞與戲劇化補語。"
+          ]
+        },
+        {
+          "id": "scene-08-line-002-cue-01",
+          "unitId": "scene-08-line-002",
+          "sceneId": "scene-08",
+          "sceneOrder": 8,
+          "order": 1,
+          "startMs": 959570,
+          "endMs": 972150,
+          "durationMs": 12580,
+          "textEn": "“Villains!” I shrieked, “dissemble no more! I admit the deed! — tear up the planks! — here, here! — it is the beating of his hideous heart!”",
+          "textZhTW": "「人是我殺的，」我放聲尖叫著，「我不想再隱瞞下去了，我承認我殺了那老頭。撬開這些木板，就是這裡的木板，老人該死的心跳聲就是從這裡發出來的！」",
+          "zhAlignment": "direct",
+          "zhReviewRequired": false,
+          "zhReadingChars": 59,
+          "readingSpeedCharsPerSec": 4.7,
+          "readingSpeedFlag": null,
+          "timingSource": "proportional-interpolation",
+          "timingConfidence": "high",
+          "reviewStatus": "needs-listening",
+          "reviewFlags": [
+            "ending-dialogue",
+            "timing-estimate",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "時間為估算值，需以實際播放聽校。"
+          ]
+        }
+      ]
+    }
+  ],
+  "lowConfidenceUnits": [],
+  "manualChineseAlignment": [
+    {
+      "unitId": "scene-02-line-001",
+      "enParagraph": "EN-03",
+      "zhParagraphs": [
+        "ZH-03",
+        "ZH-04",
+        "ZH-05"
+      ],
+      "cueCount": 16,
+      "status": "manual-aligned-needs-listening",
+      "note": "已逐 cue 人工對位；繁中文字可完整重建，時間與顯示長度仍需聽校。"
+    },
+    {
+      "unitId": "scene-04-line-001",
+      "enParagraph": "EN-07",
+      "zhParagraphs": [
+        "ZH-09",
+        "ZH-10"
+      ],
+      "cueCount": 10,
+      "status": "manual-aligned-needs-listening",
+      "note": "已逐 cue 人工對位；繁中文字可完整重建，時間與顯示長度仍需聽校。"
+    },
+    {
+      "unitId": "scene-05-line-001",
+      "enParagraph": "EN-11",
+      "zhParagraphs": [
+        "ZH-14",
+        "ZH-15"
+      ],
+      "cueCount": 14,
+      "status": "manual-aligned-needs-listening",
+      "note": "已逐 cue 人工對位；繁中文字可完整重建，時間與顯示長度仍需聽校。"
+    },
+    {
+      "unitId": "scene-08-line-001",
+      "enParagraph": "EN-17",
+      "zhParagraphs": [
+        "ZH-21",
+        "ZH-22",
+        "ZH-23"
+      ],
+      "cueCount": 17,
+      "status": "manual-aligned-needs-listening",
+      "note": "已逐 cue 人工對位；繁中文字可完整重建，時間與顯示長度仍需聽校。"
+    }
+  ],
+  "listeningAnchors": {
+    "source": "workspace/audio/listening-sheet.csv",
+    "applied": [
+      {
+        "cueId": "scene-01-line-002-cue-01",
+        "unitId": "scene-01-line-002",
+        "sceneId": "scene-01",
+        "estimatedMs": 43717,
+        "actualMs": 51000,
+        "offsetMs": 7283
+      },
+      {
+        "cueId": "scene-02-line-001-cue-01",
+        "unitId": "scene-02-line-001",
+        "sceneId": "scene-02",
+        "estimatedMs": 96496,
+        "actualMs": 102000,
+        "offsetMs": 5504
+      },
+      {
+        "cueId": "scene-03-line-001-cue-01",
+        "unitId": "scene-03-line-001",
+        "sceneId": "scene-03",
+        "estimatedMs": 239641,
+        "actualMs": 240000,
+        "offsetMs": 359
+      },
+      {
+        "cueId": "scene-03-line-002-cue-01",
+        "unitId": "scene-03-line-002",
+        "sceneId": "scene-03",
+        "estimatedMs": 304135,
+        "actualMs": 295000,
+        "offsetMs": -9135
+      },
+      {
+        "cueId": "scene-03-line-003-cue-01",
+        "unitId": "scene-03-line-003",
+        "sceneId": "scene-03",
+        "estimatedMs": 324913,
+        "actualMs": 306000,
+        "offsetMs": -18913
+      },
+      {
+        "cueId": "scene-04-line-001-cue-01",
+        "unitId": "scene-04-line-001",
+        "sceneId": "scene-04",
+        "estimatedMs": 343346,
+        "actualMs": 325000,
+        "offsetMs": -18346
+      },
+      {
+        "cueId": "scene-04-line-002-cue-01",
+        "unitId": "scene-04-line-002",
+        "sceneId": "scene-04",
+        "estimatedMs": 453555,
+        "actualMs": 417000,
+        "offsetMs": -36555
+      },
+      {
+        "cueId": "scene-04-line-003-cue-01",
+        "unitId": "scene-04-line-003",
+        "sceneId": "scene-04",
+        "estimatedMs": 474975,
+        "actualMs": 443000,
+        "offsetMs": -31975
+      },
+      {
+        "cueId": "scene-04-line-004-cue-01",
+        "unitId": "scene-04-line-004",
+        "sceneId": "scene-04",
+        "estimatedMs": 509987,
+        "actualMs": 472000,
+        "offsetMs": -37987
+      },
+      {
+        "cueId": "scene-05-line-001-cue-01",
+        "unitId": "scene-05-line-001",
+        "sceneId": "scene-05",
+        "estimatedMs": 542137,
+        "actualMs": 506000,
+        "offsetMs": -36137
+      },
+      {
+        "cueId": "scene-06-line-001-cue-01",
+        "unitId": "scene-06-line-001",
+        "sceneId": "scene-06",
+        "estimatedMs": 667204,
+        "actualMs": 639000,
+        "offsetMs": -28204
+      },
+      {
+        "cueId": "scene-06-line-002-cue-01",
+        "unitId": "scene-06-line-002",
+        "sceneId": "scene-06",
+        "estimatedMs": 689698,
+        "actualMs": 663000,
+        "offsetMs": -26698
+      },
+      {
+        "cueId": "scene-07-line-001-cue-01",
+        "unitId": "scene-07-line-001",
+        "sceneId": "scene-07",
+        "estimatedMs": 718518,
+        "actualMs": 696000,
+        "offsetMs": -22518
+      },
+      {
+        "cueId": "scene-07-line-002-cue-01",
+        "unitId": "scene-07-line-002",
+        "sceneId": "scene-07",
+        "estimatedMs": 759833,
+        "actualMs": 739000,
+        "offsetMs": -20833
+      },
+      {
+        "cueId": "scene-07-line-003-cue-01",
+        "unitId": "scene-07-line-003",
+        "sceneId": "scene-07",
+        "estimatedMs": 813945,
+        "actualMs": 787000,
+        "offsetMs": -26945
+      },
+      {
+        "cueId": "scene-08-line-001-cue-01",
+        "unitId": "scene-08-line-001",
+        "sceneId": "scene-08",
+        "estimatedMs": 853447,
+        "actualMs": 820000,
+        "offsetMs": -33447
+      },
+      {
+        "cueId": "scene-08-line-002-cue-01",
+        "unitId": "scene-08-line-002",
+        "sceneId": "scene-08",
+        "estimatedMs": 963414,
+        "actualMs": 959000,
+        "offsetMs": -4414
+      }
+    ],
+    "skipped": [
+      {
+        "cueId": "scene-01-line-001-cue-01",
+        "unitId": "scene-01-line-001",
+        "actualMs": 11000,
+        "reason": "kept human-confirmed intro boundary 11208 ms (sheet is second precision)"
+      }
+    ],
+    "note": "unit 邊界已改用使用者聽校錨點（actualStartMs 或 actualStartTimecode，秒精度）；unit 內 cue 仍依詞數比例與靜音吸附，屬段內估算。顯示延長可能使個別錨點邊界後移不到 1 秒。"
+  },
+  "readability": {
+    "metric": "zhReadingChars / cue 秒數（只計文字與數字，不含標點與空白）",
+    "warnCharsPerSec": 10,
+    "highCharsPerSec": 13,
+    "cueCount": 107,
+    "warnCueCount": 0,
+    "highCueCount": 0,
+    "warnings": []
+  },
+  "reviewChecklist": [
+    "逐一聽校 lowConfidenceUnits 列出的段落邊界，特別是 delta 較大的段落。",
+    "確認 8 個場景的 startMs/endMs 是否符合遊戲節奏。",
+    "抽查 scene-04（凝視與心跳）與 scene-08（崩潰招供）的字幕 cue 是否落在正確句子上。",
+    "檢查 4 個人工對位 line 的繁中字幕顯示長度：scene-02-line-001、scene-04-line-001、scene-05-line-001、scene-08-line-001。",
+    "確認其餘 14 個 line 由字數比例估算的繁中切分點是否需要微調。",
+    "處理 0 個繁中閱讀速度偏高的 cue（見 7.1；優先處理 reading-speed-high）。",
+    "確認最後一句「it is the beating of his hideous heart!」與 outro 的銜接。",
+    "確認背景音樂或音效是否會蓋住旁白停頓，導致靜音切點不可靠。"
+  ],
+  "handoff": {
+    "forCodex": [
+      "scenes[].cues[] 可直接作為字幕與播放時間軸；所有 cue 都標記 needs-listening。",
+      "請保留 timingConfidence 與 reviewStatus，讓 QA 能優先檢查 low 的 cue。",
+      "cue.textZhTW 是繁中字幕草案；zhAlignment=manual-aligned 代表已人工對位，estimated-proportional 代表切分點仍待校對。",
+      "cue.readingSpeedFlag 標記繁中可能看不完的 cue（reading-speed-warn / reading-speed-high）；詳細清單見 readability.warnings。",
+      "音訊播放器請以 MP3 的實際時間為準；本檔的毫秒值只是草案。"
+    ],
+    "forAntigravity": [
+      "請以 timeline.draft.csv 搭配音訊播放，抽查 cue 與字幕是否同步。",
+      "優先檢查 scene-04 與 scene-08 的長句與快速對話。",
+      "readingSpeedFlag 非空的 cue 已在建置時自動延長顯示時間；若仍有警示，再縮短繁中字幕或拆 cue。"
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0.0-draft",
+  "status": "draft-needs-review",
+  "description": "故事場景與英繁段落對照的編輯來源。build-story-data.mjs 會依此產生 scene-segmentation.draft.json 與 .md。",
+  "contentWarnings": [
+    "謀殺與心理恐怖",
+    "屍體肢解與藏屍描述",
+    "強烈壓迫感與幻聽描寫"
+  ],
+  "translationNotes": [
+    "本專案作為教育作業與私人 GitHub 連結使用；譯者、版本與授權欄位不在本次處理範圍。",
+    "英文 18 段、繁中 24 段，不是一對一；本草案以語意段落為單位對照。",
+    "4 個英文段落被繁中拆成多段：EN-03、EN-07、EN-11、EN-17；已逐 cue 人工對位。",
+    "繁中譯文有口語化、擴寫與擬聲（例如「砰砰」）處理；本草案不改寫譯文，只標記待校對處。"
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "order": 1,
+      "titleEn": "Confession and Motive",
+      "titleZhTW": "自白與動機",
+      "summaryZhTW": "敘述者否認自己瘋狂，強調聽力異常敏銳，並坦承因為老人的「禿鷹眼」而興起殺意。",
+      "units": [
+        {
+          "en": 1,
+          "zh": [1],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中譯文語氣較口語，並有擴寫（例如「天上人間」）；語意與英文段落相符。",
+            "字幕若採繁中，需確認是否保留英文的破折號節奏。"
+          ]
+        },
+        {
+          "en": 2,
+          "zh": [2],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把「I loved the old man」等句重複強調；語意相符，但句數與英文不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "order": 2,
+      "titleEn": "Seven Nights of Watching",
+      "titleZhTW": "七夜潛行",
+      "summaryZhTW": "連續七夜，敘述者在午夜潛入老人房間，以提燈微光尋找睜開的眼睛，但眼睛始終閉著。",
+      "units": [
+        {
+          "en": 3,
+          "zh": [3, 4, 5],
+          "zhBlocks": [
+            { "zh": [3], "enSentenceStart": 1, "enSentenceEnd": 9 },
+            { "zh": [4], "enSentenceStart": 10, "enSentenceEnd": 12 },
+            { "zh": [5], "enSentenceStart": 13, "enSentenceEnd": 16 }
+          ],
+          "reviewFlags": ["zh-one-to-many", "translation-paraphrase"],
+          "notes": [
+            "英文單一長段，繁中拆成三段（ZH-03～05）。",
+            "時間軸與字幕需按三段重新分配，不能假設英文句與繁中句一一對齊。",
+            "繁中在夜探流程與「虛偽問候」處有補充描述，語意相符。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "order": 3,
+      "titleEn": "The Eighth Night",
+      "titleZhTW": "第八夜",
+      "summaryZhTW": "第八夜開門時老人驚醒；敘述者靜止一小時，聽見老人因恐懼而發出的呻吟。",
+      "units": [
+        {
+          "en": 4,
+          "zh": [6],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中補入「讀到這裡，你或許認為……不會再這麼認為啦」等敘述者插語，屬譯文風格。"
+          ]
+        },
+        {
+          "en": 5,
+          "zh": [7],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "英文「Who’s there?」譯為「是誰在那裡鬼鬼祟祟的？」；語氣較強，字幕用語待確認。"
+          ]
+        },
+        {
+          "en": 6,
+          "zh": [8],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把牆裡蛀蟲聲與敘述者自身作類比，語意相近但句式改寫。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "order": 4,
+      "titleEn": "The Eye and the Heartbeat",
+      "titleZhTW": "凝視與心跳",
+      "summaryZhTW": "提燈微光落在睜開的禿鷹眼上；老人的心跳聲越來越大，敘述者的恐懼與暴怒也隨之高漲。",
+      "units": [
+        {
+          "en": 7,
+          "zh": [9, 10],
+          "zhBlocks": [
+            { "zh": [9], "enSentenceStart": 1, "enSentenceEnd": 6 },
+            { "zh": [10], "enSentenceStart": 7, "enSentenceEnd": 13 }
+          ],
+          "reviewFlags": ["zh-one-to-many", "translation-paraphrase"],
+          "notes": [
+            "英文長段，繁中拆成兩段（ZH-09～10）。",
+            "繁中把老人的自我安慰與死神陰影分段敘述，字幕需按語意重新切分。"
+          ]
+        },
+        {
+          "en": 8,
+          "zh": [11],
+          "reviewFlags": [],
+          "notes": [
+            "對照相對直接；仍建議人工確認「蜘蛛絲般的微光」等意象的斷句。"
+          ]
+        },
+        {
+          "en": 9,
+          "zh": [12],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把「a hideous veil」譯為「蒙上薄霧」並重組句式；語意相符。"
+          ]
+        },
+        {
+          "en": 10,
+          "zh": [13],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把心跳比喻為戰鼓，並補入「行動！行動！」；語氣較英文強烈。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "order": 5,
+      "titleEn": "The Murder",
+      "titleZhTW": "行凶",
+      "summaryZhTW": "心跳聲大到無法忍受，敘述者撲向老人，將他拖到地上並用床墊悶死。",
+      "units": [
+        {
+          "en": 11,
+          "zh": [14, 15],
+          "zhBlocks": [
+            { "zh": [14], "enSentenceStart": 1, "enSentenceEnd": 14 },
+            { "zh": [15], "enSentenceStart": 15, "enSentenceEnd": 29 }
+          ],
+          "reviewFlags": ["zh-one-to-many", "translation-paraphrase"],
+          "notes": [
+            "英文長段，繁中拆成兩段（ZH-14～15）。",
+            "繁中把「hellish tattoo」譯為「戰鼓般的心跳」，並補入「就是現在，老人領死吧！」等戲劇化語句。",
+            "此段含殺人描寫；內容警示僅作素材註記，不在本次作業範圍。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "order": 6,
+      "titleEn": "Concealment",
+      "titleZhTW": "藏屍",
+      "summaryZhTW": "敘述者肢解屍體，撬起三塊地板藏入夾層，清理血跡，並確信無人能察覺。",
+      "units": [
+        {
+          "en": 12,
+          "zh": [16],
+          "reviewFlags": ["content-warning", "translation-paraphrase"],
+          "notes": [
+            "含肢解屍體描述；內容警示僅作素材註記，不在本次作業範圍。",
+            "繁中把「I dismembered the corpse」具體化為「肢解屍體」，語意相符。"
+          ]
+        },
+        {
+          "en": 13,
+          "zh": [17],
+          "reviewFlags": ["content-warning", "translation-paraphrase"],
+          "notes": [
+            "繁中補入「我是在浴缸裡肢解屍體」，英文原句為「A tub had caught all」；語意相近但細節更明確。",
+            "藏屍手法與「no stain of any kind」的對應需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "order": 7,
+      "titleEn": "The Police Visit",
+      "titleZhTW": "警方來訪",
+      "summaryZhTW": "清晨四點，三名警官因鄰居聽見尖叫而來；敘述者從容招待，甚至坐在藏屍處正上方。",
+      "units": [
+        {
+          "en": 14,
+          "zh": [18],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把「I went down to open it with a light heart」譯得較口語；語意相符。"
+          ]
+        },
+        {
+          "en": 15,
+          "zh": [19],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把「in the wild audacity of my perfect triumph」譯為「像是宣告大勝利一般」；語氣相符。"
+          ]
+        },
+        {
+          "en": 16,
+          "zh": [20],
+          "reviewFlags": ["translation-paraphrase"],
+          "notes": [
+            "繁中把「ringing in my ears」具體化為「砰砰」聲；字幕是否採用此擬聲待確認。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "order": 8,
+      "titleEn": "The Confession",
+      "titleZhTW": "崩潰招供",
+      "summaryZhTW": "敘述者耳中的心跳聲越來越響，認為警官在嘲弄他，最終崩潰招認。",
+      "units": [
+        {
+          "en": 17,
+          "zh": [21, 22, 23],
+          "zhBlocks": [
+            { "zh": [21], "enSentenceStart": 1, "enSentenceEnd": 5 },
+            { "zh": [22], "enSentenceStart": 6, "enSentenceEnd": 13 },
+            { "zh": [23], "enSentenceStart": 14, "enSentenceEnd": 25 }
+          ],
+          "reviewFlags": ["zh-one-to-many", "translation-paraphrase"],
+          "notes": [
+            "英文長段，繁中拆成三段（ZH-21～23）。",
+            "繁中大量使用「砰砰」擬聲與口語化改寫，字幕需逐句校對。",
+            "此段節奏最快、情緒最強，時間軸誤差也最容易被察覺。"
+          ]
+        },
+        {
+          "en": 18,
+          "zh": [24],
+          "reviewFlags": ["translation-paraphrase", "ending-dialogue"],
+          "notes": [
+            "英文結尾是「Villains! … dissemble no more! …」，繁中改寫為「人是我殺的……我不想再隱瞞下去了」。",
+            "指涉與語氣不同（英文先罵警官，繁中先自白）；字幕策略需人工確認。"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewChecklist": [
+    "確認 8 個場景邊界與 18 個英文段落的起訖（正文 00:11.208–00:16:12.150 已由使用者聽校確認）。",
+    "抽查 4 個一對多 line 的人工字幕對位與直式手機顯示長度：EN-03、EN-07、EN-11、EN-17。",
+    "確認其餘 14 個 line 的自動繁中切分點是否需要微調。",
+    "確認字幕斷句、繁中擬聲（砰砰）與結尾招供的用語策略。",
+    "確認遊戲中是否需要同時顯示英文原文與繁中字幕。"
+  ]
+}

@@ -1,0 +1,1918 @@
+{
+  "schemaVersion": "1.0.0-draft",
+  "status": "draft-needs-review",
+  "generatedBy": "scripts/build-story-data.mjs",
+  "generatedFrom": "workspace/story/scene-map.json",
+  "project": "The Tell-Tale Heart",
+  "sources": {
+    "textEn": {
+      "path": "workspace/raw_text/The Tell-Tale Heart.txt",
+      "fileName": "The Tell-Tale Heart.txt",
+      "sizeBytes": 11580,
+      "sha256": "4c33e8085582418c8286d4b7ad6570d932e1e72a40bbbc18838f184cd30c7324",
+      "note": "唯讀原始英文文本；本腳本不修改。"
+    },
+    "textZhTW": {
+      "path": "workspace/raw_text/The Tell-Tale Heart_zh-TW.txt",
+      "fileName": "The Tell-Tale Heart_zh-TW.txt",
+      "sizeBytes": 14077,
+      "sha256": "0d067512a899b2bc426996ddb1e0d3f9e915fde83d89a27ca4f3bc27ea1ce25b",
+      "note": "唯讀原始繁中譯文；本腳本不修改。"
+    },
+    "audio": {
+      "path": "workspace/raw_audio/The Tell-Tale Heart by Edgar Allan Poe.mp3",
+      "fileName": "The Tell-Tale Heart by Edgar Allan Poe.mp3",
+      "sizeBytes": 15917370,
+      "sha256": "31712d467d52c2a90a912a7afb7a6d376cb57055f010e4e90879f711d4b1cefb",
+      "note": "唯讀旁白 MP3；本腳本不修改。"
+    },
+    "sceneMap": {
+      "path": "workspace/story/scene-map.json",
+      "fileName": "scene-map.json",
+      "sizeBytes": 10327,
+      "sha256": "30a17c712cf51a354c53077611459face23ec93db80155a2cd95dab37e4dc969",
+      "note": "場景與段落對照的編輯來源。"
+    },
+    "cueAlignment": {
+      "path": "workspace/story/cue-alignment.json",
+      "fileName": "cue-alignment.json",
+      "sizeBytes": 12171,
+      "sha256": "8989f559affe36188c2d1aa290d8d04a1912b1e4de65189a5a04994692760728",
+      "note": "4 個一對多 line 的人工字幕對位；本腳本只讀取。"
+    }
+  },
+  "summary": {
+    "sceneCount": 8,
+    "unitCount": 18,
+    "totalEnWords": 2152,
+    "totalZhChars": 4650,
+    "oneToOneCount": 14,
+    "oneToManyCount": 4
+  },
+  "segmentationRules": [
+    "以英文段落的語意單位作為 line；英文 18 段全部保留，不切割英文原文。",
+    "繁中段落依語意併入對應的英文 line；英文一段可對應繁中多段。",
+    "不修改、不改寫、不補寫任何原文；notes 只記錄觀察與待確認事項。",
+    "場景切分是遊戲節奏草案，不是唯一正解；可依垂直切片體驗調整。",
+    "4 個一對多 line 的字幕切分改用 workspace/story/cue-alignment.json 的人工對位；其餘 line 由 build-timeline-draft.mjs 自動切分並標記為估算。"
+  ],
+  "contentWarnings": [
+    "謀殺與心理恐怖",
+    "屍體肢解與藏屍描述",
+    "強烈壓迫感與幻聽描寫"
+  ],
+  "translationNotes": [
+    "本專案作為教育作業與私人 GitHub 連結使用；譯者、版本與授權欄位不在本次處理範圍。",
+    "英文 18 段、繁中 24 段，不是一對一；本草案以語意段落為單位對照。",
+    "4 個英文段落被繁中拆成多段：EN-03、EN-07、EN-11、EN-17；已逐 cue 人工對位。",
+    "繁中譯文有口語化、擴寫與擬聲（例如「砰砰」）處理；本草案不改寫譯文，只標記待校對處。"
+  ],
+  "translationAlignment": {
+    "totalEnParagraphs": 18,
+    "totalZhTWParagraphs": 24,
+    "oneToOneCount": 14,
+    "oneToManyCount": 4,
+    "oneToMany": [
+      {
+        "unitId": "scene-02-line-001",
+        "enParagraph": "EN-03",
+        "zhParagraphs": [
+          "ZH-03",
+          "ZH-04",
+          "ZH-05"
+        ],
+        "cueCount": 16,
+        "note": "英文單段被繁中拆成多段；字幕與時間軸需按繁中段落重新分配。"
+      },
+      {
+        "unitId": "scene-04-line-001",
+        "enParagraph": "EN-07",
+        "zhParagraphs": [
+          "ZH-09",
+          "ZH-10"
+        ],
+        "cueCount": 10,
+        "note": "英文單段被繁中拆成多段；字幕與時間軸需按繁中段落重新分配。"
+      },
+      {
+        "unitId": "scene-05-line-001",
+        "enParagraph": "EN-11",
+        "zhParagraphs": [
+          "ZH-14",
+          "ZH-15"
+        ],
+        "cueCount": 14,
+        "note": "英文單段被繁中拆成多段；字幕與時間軸需按繁中段落重新分配。"
+      },
+      {
+        "unitId": "scene-08-line-001",
+        "enParagraph": "EN-17",
+        "zhParagraphs": [
+          "ZH-21",
+          "ZH-22",
+          "ZH-23"
+        ],
+        "cueCount": 17,
+        "note": "英文單段被繁中拆成多段；字幕與時間軸需按繁中段落重新分配。"
+      }
+    ],
+    "zhBlockAlignment": [
+      {
+        "unitId": "scene-02-line-001",
+        "blocks": [
+          {
+            "zh": [
+              "ZH-03"
+            ],
+            "enSentenceStart": 1,
+            "enSentenceEnd": 9
+          },
+          {
+            "zh": [
+              "ZH-04"
+            ],
+            "enSentenceStart": 10,
+            "enSentenceEnd": 12
+          },
+          {
+            "zh": [
+              "ZH-05"
+            ],
+            "enSentenceStart": 13,
+            "enSentenceEnd": 16
+          }
+        ],
+        "note": "以英文句序範圍對應繁中段落，作為人工字幕對位的粗對照。"
+      },
+      {
+        "unitId": "scene-04-line-001",
+        "blocks": [
+          {
+            "zh": [
+              "ZH-09"
+            ],
+            "enSentenceStart": 1,
+            "enSentenceEnd": 6
+          },
+          {
+            "zh": [
+              "ZH-10"
+            ],
+            "enSentenceStart": 7,
+            "enSentenceEnd": 13
+          }
+        ],
+        "note": "以英文句序範圍對應繁中段落，作為人工字幕對位的粗對照。"
+      },
+      {
+        "unitId": "scene-05-line-001",
+        "blocks": [
+          {
+            "zh": [
+              "ZH-14"
+            ],
+            "enSentenceStart": 1,
+            "enSentenceEnd": 14
+          },
+          {
+            "zh": [
+              "ZH-15"
+            ],
+            "enSentenceStart": 15,
+            "enSentenceEnd": 29
+          }
+        ],
+        "note": "以英文句序範圍對應繁中段落，作為人工字幕對位的粗對照。"
+      },
+      {
+        "unitId": "scene-08-line-001",
+        "blocks": [
+          {
+            "zh": [
+              "ZH-21"
+            ],
+            "enSentenceStart": 1,
+            "enSentenceEnd": 5
+          },
+          {
+            "zh": [
+              "ZH-22"
+            ],
+            "enSentenceStart": 6,
+            "enSentenceEnd": 13
+          },
+          {
+            "zh": [
+              "ZH-23"
+            ],
+            "enSentenceStart": 14,
+            "enSentenceEnd": 25
+          }
+        ],
+        "note": "以英文句序範圍對應繁中段落，作為人工字幕對位的粗對照。"
+      }
+    ],
+    "manualCueAlignment": [
+      {
+        "unitId": "scene-02-line-001",
+        "enParagraph": "EN-03",
+        "zhParagraphs": [
+          "ZH-03",
+          "ZH-04",
+          "ZH-05"
+        ],
+        "cueCount": 16,
+        "source": "workspace/story/cue-alignment.json",
+        "note": "逐 cue 人工對位；文字可完整重建，時間仍待聽校。"
+      },
+      {
+        "unitId": "scene-04-line-001",
+        "enParagraph": "EN-07",
+        "zhParagraphs": [
+          "ZH-09",
+          "ZH-10"
+        ],
+        "cueCount": 10,
+        "source": "workspace/story/cue-alignment.json",
+        "note": "逐 cue 人工對位；文字可完整重建，時間仍待聽校。"
+      },
+      {
+        "unitId": "scene-05-line-001",
+        "enParagraph": "EN-11",
+        "zhParagraphs": [
+          "ZH-14",
+          "ZH-15"
+        ],
+        "cueCount": 14,
+        "source": "workspace/story/cue-alignment.json",
+        "note": "逐 cue 人工對位；文字可完整重建，時間仍待聽校。"
+      },
+      {
+        "unitId": "scene-08-line-001",
+        "enParagraph": "EN-17",
+        "zhParagraphs": [
+          "ZH-21",
+          "ZH-22",
+          "ZH-23"
+        ],
+        "cueCount": 17,
+        "source": "workspace/story/cue-alignment.json",
+        "note": "逐 cue 人工對位；文字可完整重建，時間仍待聽校。"
+      }
+    ],
+    "notes": [
+      "其餘 14 個英文段落與繁中段落為一對一。",
+      "一對一僅代表語意段落對應，不代表英文句與繁中句逐句對齊。",
+      "4 個一對多 line 已逐句人工對位，不再依字數比例猜測繁中切分點。"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-01",
+      "order": 1,
+      "titleEn": "Confession and Motive",
+      "titleZhTW": "自白與動機",
+      "summaryZhTW": "敘述者否認自己瘋狂，強調聽力異常敏銳，並坦承因為老人的「禿鷹眼」而興起殺意。",
+      "sourceEnParagraphs": [
+        "EN-01",
+        "EN-02"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-01",
+        "ZH-02"
+      ],
+      "unitIds": [
+        "scene-01-line-001",
+        "scene-01-line-002"
+      ],
+      "metrics": {
+        "enWords": 191,
+        "zhChars": 456,
+        "unitCount": 2
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-01-line-001",
+          "sceneId": "scene-01",
+          "order": 1,
+          "globalOrder": 1,
+          "textEn": "True! — nervous — very, very dreadfully nervous I had been and am; but why will you say that I am mad? The disease had sharpened my senses — not destroyed — not dulled them. Above all was the sense of hearing acute. I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad? Hearken! and observe how healthily — how calmly I can tell you the whole story.",
+          "textZhTW": "沒錯，我是真的很緊張不安，我一直以來就是這麼神經兮兮的。什麼？你說我瘋了，才沒有！神經緊張，不但沒危害，反而使我的知覺更敏銳；尤其是聽力，我的聽力可是出奇敏銳，天上人間發出的聲音我全聽得見，甚至連地獄來的聲音我也聽了不少。這麼一來，你倒說說看，我這樣像是瘋了嗎？你且仔細聽聽我是怎麼說這故事的，仔細觀察，你就知道我有多健康正常，我有多沉著冷靜。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-01",
+            "lineStart": 3,
+            "lineEnd": 3
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-01",
+              "lineStart": 3,
+              "lineEnd": 3
+            }
+          ],
+          "metrics": {
+            "enWords": 75,
+            "zhChars": 172
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中譯文語氣較口語，並有擴寫（例如「天上人間」）；語意與英文段落相符。",
+            "字幕若採繁中，需確認是否保留英文的破折號節奏。"
+          ]
+        },
+        {
+          "id": "scene-01-line-002",
+          "sceneId": "scene-01",
+          "order": 2,
+          "globalOrder": 2,
+          "textEn": "It is impossible to say how first the idea entered my brain; but once conceived, it haunted me day and night. Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this! One of his eyes resembled that of a vulture — a pale blue eye, with a film over it. Whenever it fell upon me, my blood ran cold; and so by degrees — very gradually — I made up my mind to take the life of the old man, and thus rid myself of the eye forever.",
+          "textZhTW": "我是什麼時候興起這個念頭已經不可考，我只知道，打從有此念頭開始，這個想法就日夜在我腦海裡盤旋，揮之不去。我之所以會對老人興起這個念頭，不是因為某個特定目的或憤怒怨恨，事實上，我愛他，我愛這個老人。老人對我很好，從來沒罵過我或羞辱我，我之所以會這麼計畫，也不是圖他的財產。那究竟是為了什麼呢？我想，是為了他那顆眼珠子，沒錯，就是為了眼珠子，我才會興起這個念頭。老人那隻眼睛的眼珠是淡藍色的，就像覆上了一層薄霧，像隻禿鷹的眼；每當這隻眼睛的目光掃向我，我全身的血液就會變冷、凍結。日復一日，漸漸地，我再也受不了老人的目光，於是下定決心要奪走他的性命，永遠地擺脫那顆眼珠子。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-02",
+            "lineStart": 5,
+            "lineEnd": 5
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-02",
+              "lineStart": 5,
+              "lineEnd": 5
+            }
+          ],
+          "metrics": {
+            "enWords": 116,
+            "zhChars": 284
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把「I loved the old man」等句重複強調；語意相符，但句數與英文不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "order": 2,
+      "titleEn": "Seven Nights of Watching",
+      "titleZhTW": "七夜潛行",
+      "summaryZhTW": "連續七夜，敘述者在午夜潛入老人房間，以提燈微光尋找睜開的眼睛，但眼睛始終閉著。",
+      "sourceEnParagraphs": [
+        "EN-03"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-03",
+        "ZH-04",
+        "ZH-05"
+      ],
+      "unitIds": [
+        "scene-02-line-001"
+      ],
+      "metrics": {
+        "enWords": 319,
+        "zhChars": 593,
+        "unitCount": 1
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-02-line-001",
+          "sceneId": "scene-02",
+          "order": 1,
+          "globalOrder": 3,
+          "textEn": "Now this is the point. You fancy me mad. Madmen know nothing. But you should have seen me. You should have seen how wisely I proceeded — with what caution — with what foresight — with what dissimulation I went to work! I was never kinder to the old man than during the whole week before I killed him. And every night, about midnight, I turned the latch of his door and opened it — oh, so gently! And then, when I had made an opening sufficient for my head, I put in a dark lantern, all closed, closed, so that no light shone out, and then I thrust in my head. Oh, you would have laughed to see how cunningly I thrust it in! I moved it slowly — very, very slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my whole head within the opening so far that I could see him as he lay upon his bed. Ha! — would a madman have been so wise as this? And then, when my head was well in the room, I undid the lantern cautiously — oh, so cautiously — cautiously (for the hinges creaked) — I undid it just so much that a single thin ray fell upon the vulture eye. And this I did for seven long nights — every night just at midnight — but I found the eye always closed; and so it was impossible to do the work; for it was not the old man who vexed me, but his Evil Eye. And every morning, when the day broke, I went boldly into the chamber, and spoke courageously to him, calling him by name in a hearty tone, and inquiring how he had passed the night. So you see he would have been a very profound old man, indeed, to suspect that every night, just at twelve, I looked in upon him while he slept.",
+          "textZhTW": "光憑一顆眼珠就興起殺人念頭？你一定覺得我瘋了。然而，瘋子應該是瘋瘋癲癲、神經失常的吧，但你看看我，我的謀殺計畫是如此聰明機伶、如此小心、如此深謀遠慮、如此鎮定冷靜，如果我真的瘋了，我做得到這些嗎？在我預計殺人的前一星期裡，我對這個老人可是加倍的好。那一個星期裡，每天深夜12點，我都會輕輕轉動老人房門的門鎖，打開房門，開到和我的頭一般寬的門縫，然後，再把一盞遮光的黑提燈（用這種燈，才不致有燈光外洩）伸進門裡，接著我再慢慢把頭探入（天啊，你要是看到我探頭進去的模樣有多機伶，你一定會忍不住笑出來的）。\n\n為了怕吵醒睡夢中的老人，我的頭移動得非常、非常緩慢，每回都得花上一個鐘頭，才能把頭完全伸進門裡邊，看到熟睡中的老人。哈！你說一個瘋子可能這麼聰明謹慎嗎？\n\n當我把頭完全探進房裡後，便開始非常、非常小心謹慎地稍稍打開提燈蓋（如果不夠小心，提燈蓋的絞鍊就會發出咯吱咯吱的聲響），好讓一縷微光落在那隻禿鷹般的眼睛上……連續七天、每天午夜12點，我都重複做著這件事，但那隻禿鷹般的眼睛卻從未睜開，讓我根本無從下手，因為我想對付的是那隻惡毒的眼珠子，而不是熟睡中的慈祥老人。等到隔天天一亮，我就會鼓起勇氣直接走進老人房裡，和他說話，誠懇地叫他的名字，問他前一晚睡得好不好。我是如此虛偽而鎮定地面對他，老人當然也同樣誠懇相對。如果說，他其實一直都知道我在夜半時偷窺他，那他也未免太鎮定、太深不可測了吧！",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-03",
+            "lineStart": 7,
+            "lineEnd": 7
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-03",
+              "lineStart": 7,
+              "lineEnd": 7
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-04",
+              "lineStart": 9,
+              "lineEnd": 9
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-05",
+              "lineStart": 11,
+              "lineEnd": 11
+            }
+          ],
+          "metrics": {
+            "enWords": 319,
+            "zhChars": 593
+          },
+          "zhAlignment": "one-to-many",
+          "zhBlocks": [
+            {
+              "zh": [
+                "ZH-03"
+              ],
+              "enSentenceStart": 1,
+              "enSentenceEnd": 9
+            },
+            {
+              "zh": [
+                "ZH-04"
+              ],
+              "enSentenceStart": 10,
+              "enSentenceEnd": 12
+            },
+            {
+              "zh": [
+                "ZH-05"
+              ],
+              "enSentenceStart": 13,
+              "enSentenceEnd": 16
+            }
+          ],
+          "cueAlignment": [
+            {
+              "order": 1,
+              "enSpec": [
+                1,
+                2
+              ],
+              "textEn": "Now this is the point. You fancy me mad.",
+              "textZhTW": "光憑一顆眼珠就興起殺人念頭？你一定覺得我瘋了。"
+            },
+            {
+              "order": 2,
+              "enSpec": [
+                3,
+                4,
+                5
+              ],
+              "textEn": "Madmen know nothing. But you should have seen me. You should have seen how wisely I proceeded — with what caution — with what foresight — with what dissimulation I went to work!",
+              "textZhTW": "然而，瘋子應該是瘋瘋癲癲、神經失常的吧，但你看看我，我的謀殺計畫是如此聰明機伶、如此小心、如此深謀遠慮、如此鎮定冷靜，如果我真的瘋了，我做得到這些嗎？"
+            },
+            {
+              "order": 3,
+              "enSpec": [
+                6
+              ],
+              "textEn": "I was never kinder to the old man than during the whole week before I killed him.",
+              "textZhTW": "在我預計殺人的前一星期裡，我對這個老人可是加倍的好。"
+            },
+            {
+              "order": 4,
+              "enSpec": [
+                7
+              ],
+              "textEn": "And every night, about midnight, I turned the latch of his door and opened it — oh, so gently!",
+              "textZhTW": "那一個星期裡，每天深夜12點，我都會輕輕轉動老人房門的門鎖，打開房門，"
+            },
+            {
+              "order": 5,
+              "enSpec": [
+                {
+                  "s": 8,
+                  "from": 1,
+                  "to": 21
+                }
+              ],
+              "textEn": "And then, when I had made an opening sufficient for my head, I put in a dark lantern, all closed, closed,",
+              "textZhTW": "開到和我的頭一般寬的門縫，然後，再把一盞遮光的黑提燈（用這種燈，才不致有燈光外洩）伸進門裡，"
+            },
+            {
+              "order": 6,
+              "enSpec": [
+                {
+                  "s": 8,
+                  "from": 22,
+                  "to": 34
+                },
+                9
+              ],
+              "textEn": "so that no light shone out, and then I thrust in my head. Oh, you would have laughed to see how cunningly I thrust it in!",
+              "textZhTW": "接著我再慢慢把頭探入（天啊，你要是看到我探頭進去的模樣有多機伶，你一定會忍不住笑出來的）。"
+            },
+            {
+              "order": 7,
+              "enSpec": [
+                10
+              ],
+              "textEn": "I moved it slowly — very, very slowly, so that I might not disturb the old man’s sleep.",
+              "textZhTW": "為了怕吵醒睡夢中的老人，我的頭移動得非常、非常緩慢，"
+            },
+            {
+              "order": 8,
+              "enSpec": [
+                11
+              ],
+              "textEn": "It took me an hour to place my whole head within the opening so far that I could see him as he lay upon his bed.",
+              "textZhTW": "每回都得花上一個鐘頭，才能把頭完全伸進門裡邊，看到熟睡中的老人。"
+            },
+            {
+              "order": 9,
+              "enSpec": [
+                12
+              ],
+              "textEn": "Ha! — would a madman have been so wise as this?",
+              "textZhTW": "哈！你說一個瘋子可能這麼聰明謹慎嗎？"
+            },
+            {
+              "order": 10,
+              "enSpec": [
+                {
+                  "s": 13,
+                  "from": 1,
+                  "to": 26
+                }
+              ],
+              "textEn": "And then, when my head was well in the room, I undid the lantern cautiously — oh, so cautiously — cautiously (for the hinges creaked) —",
+              "textZhTW": "當我把頭完全探進房裡後，便開始非常、非常小心謹慎地稍稍打開提燈蓋（如果不夠小心，提燈蓋的絞鍊就會發出咯吱咯吱的聲響），"
+            },
+            {
+              "order": 11,
+              "enSpec": [
+                {
+                  "s": 13,
+                  "from": 27,
+                  "to": 42
+                }
+              ],
+              "textEn": "I undid it just so much that a single thin ray fell upon the vulture eye.",
+              "textZhTW": "好讓一縷微光落在那隻禿鷹般的眼睛上……"
+            },
+            {
+              "order": 12,
+              "enSpec": [
+                {
+                  "s": 14,
+                  "from": 1,
+                  "to": 22
+                }
+              ],
+              "textEn": "And this I did for seven long nights — every night just at midnight — but I found the eye always closed;",
+              "textZhTW": "連續七天、每天午夜12點，我都重複做著這件事，但那隻禿鷹般的眼睛卻從未睜開，"
+            },
+            {
+              "order": 13,
+              "enSpec": [
+                {
+                  "s": 14,
+                  "from": 23,
+                  "to": 45
+                }
+              ],
+              "textEn": "and so it was impossible to do the work; for it was not the old man who vexed me, but his Evil Eye.",
+              "textZhTW": "讓我根本無從下手，因為我想對付的是那隻惡毒的眼珠子，而不是熟睡中的慈祥老人。"
+            },
+            {
+              "order": 14,
+              "enSpec": [
+                {
+                  "s": 15,
+                  "from": 1,
+                  "to": 13
+                }
+              ],
+              "textEn": "And every morning, when the day broke, I went boldly into the chamber,",
+              "textZhTW": "等到隔天天一亮，我就會鼓起勇氣直接走進老人房裡，"
+            },
+            {
+              "order": 15,
+              "enSpec": [
+                {
+                  "s": 15,
+                  "from": 14,
+                  "to": 34
+                }
+              ],
+              "textEn": "and spoke courageously to him, calling him by name in a hearty tone, and inquiring how he had passed the night.",
+              "textZhTW": "和他說話，誠懇地叫他的名字，問他前一晚睡得好不好。"
+            },
+            {
+              "order": 16,
+              "enSpec": [
+                16
+              ],
+              "textEn": "So you see he would have been a very profound old man, indeed, to suspect that every night, just at twelve, I looked in upon him while he slept.",
+              "textZhTW": "我是如此虛偽而鎮定地面對他，老人當然也同樣誠懇相對。如果說，他其實一直都知道我在夜半時偷窺他，那他也未免太鎮定、太深不可測了吧！"
+            }
+          ],
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "英文單一長段，繁中拆成三段（ZH-03～05）。",
+            "時間軸與字幕需按三段重新分配，不能假設英文句與繁中句一一對齊。",
+            "繁中在夜探流程與「虛偽問候」處有補充描述，語意相符。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "order": 3,
+      "titleEn": "The Eighth Night",
+      "titleZhTW": "第八夜",
+      "summaryZhTW": "第八夜開門時老人驚醒；敘述者靜止一小時，聽見老人因恐懼而發出的呻吟。",
+      "sourceEnParagraphs": [
+        "EN-04",
+        "EN-05",
+        "EN-06"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-06",
+        "ZH-07",
+        "ZH-08"
+      ],
+      "unitIds": [
+        "scene-03-line-001",
+        "scene-03-line-002",
+        "scene-03-line-003"
+      ],
+      "metrics": {
+        "enWords": 232,
+        "zhChars": 461,
+        "unitCount": 3
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-03-line-001",
+          "sceneId": "scene-03",
+          "order": 1,
+          "globalOrder": 4,
+          "textEn": "Upon the eighth night I was more than usually cautious in opening the door. A watch’s minute hand moves more quickly than did mine. Never before that night had I felt the extent of my own powers — of my sagacity. I could scarcely contain my feelings of triumph. To think that there I was, opening the door, little by little, and he not even to dream of my secret deeds or thoughts. I fairly chuckled at the idea; and perhaps he heard me; for he moved on the bed suddenly, as if startled. Now you may think that I drew back — but no. His room was as black as pitch with the thick darkness, (for the shutters were close fastened, through fear of robbers,) and so I knew that he could not see the opening of the door, and I kept pushing it on steadily, steadily.",
+          "textZhTW": "到了第八天的夜晚，我開門鎖的技巧愈發純熟了。我的動作小心謹慎，可是比手錶分針移動的速度還要慢，我從沒想過自己可以把這種躡手躡腳的機伶潛能發揮到如此極致，我心中在狂喜、在歡呼，簡直抑制不住，很想狂笑出來！只要想到我正一步步打開老人的房門，而老人對我的祕密行動及念頭卻渾然不知，我就忍不住竊笑了起來。然而，可能因為聽到我的笑聲，老人忽然驚動了一下。讀到這裡，你或許認為我會因此退縮回門外，然而，我並沒有。老人的房間黑漆漆一片（為了怕盜匪入侵，百葉窗一律緊閉），因此我知道，他根本不可能看得見有人在開門，我於是老神在在地繼續推開房門。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-04",
+            "lineStart": 9,
+            "lineEnd": 9
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-06",
+              "lineStart": 13,
+              "lineEnd": 13
+            }
+          ],
+          "metrics": {
+            "enWords": 146,
+            "zhChars": 264
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中補入「讀到這裡，你或許認為……不會再這麼認為啦」等敘述者插語，屬譯文風格。"
+          ]
+        },
+        {
+          "id": "scene-03-line-002",
+          "sceneId": "scene-03",
+          "order": 2,
+          "globalOrder": 5,
+          "textEn": "I had my head in, and was about to open the lantern, when my thumb slipped upon the tin fastening, and the old man sprang up in the bed, crying out — “Who’s there?”",
+          "textZhTW": "當我把頭探進房裡，正準備打開提燈蓋時，老人忽然從床上坐起，並大聲叫著：「是誰在那裡鬼鬼祟祟的？」",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-05",
+            "lineStart": 11,
+            "lineEnd": 11
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-07",
+              "lineStart": 15,
+              "lineEnd": 15
+            }
+          ],
+          "metrics": {
+            "enWords": 33,
+            "zhChars": 48
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "英文「Who’s there?」譯為「是誰在那裡鬼鬼祟祟的？」；語氣較強，字幕用語待確認。"
+          ]
+        },
+        {
+          "id": "scene-03-line-003",
+          "sceneId": "scene-03",
+          "order": 3,
+          "globalOrder": 6,
+          "textEn": "I kept quite still and said nothing. For a whole hour I did not move a muscle, and in the meantime I did not hear him lie down. He was still sitting up in the bed listening; — just as I have done, night after night, hearkening to the death watches in the wall.",
+          "textZhTW": "忽然聽到老人大叫，我並不心慌，我靜止手邊的動作，保持沉靜。一個小時過去了，我連根汗毛都沒動過，老人也依舊維持坐姿，沒躺回床上。他直挺挺地坐在床上，似乎想聽出些什麼細微的聲響，他這舉動我很了解，就如同我夜夜都在聆聽牆裡的蠹蟲啃蝕木頭一樣，蟲兒發出的咯咯聲響猶如死亡之聲，夜夜都在侵蝕我的靈魂、我的心。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-06",
+            "lineStart": 13,
+            "lineEnd": 13
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-08",
+              "lineStart": 17,
+              "lineEnd": 17
+            }
+          ],
+          "metrics": {
+            "enWords": 53,
+            "zhChars": 149
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把牆裡蛀蟲聲與敘述者自身作類比，語意相近但句式改寫。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "order": 4,
+      "titleEn": "The Eye and the Heartbeat",
+      "titleZhTW": "凝視與心跳",
+      "summaryZhTW": "提燈微光落在睜開的禿鷹眼上；老人的心跳聲越來越大，敘述者的恐懼與暴怒也隨之高漲。",
+      "sourceEnParagraphs": [
+        "EN-07",
+        "EN-08",
+        "EN-09",
+        "EN-10"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-09",
+        "ZH-10",
+        "ZH-11",
+        "ZH-12",
+        "ZH-13"
+      ],
+      "unitIds": [
+        "scene-04-line-001",
+        "scene-04-line-002",
+        "scene-04-line-003",
+        "scene-04-line-004"
+      ],
+      "metrics": {
+        "enWords": 447,
+        "zhChars": 826,
+        "unitCount": 4
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-04-line-001",
+          "sceneId": "scene-04",
+          "order": 1,
+          "globalOrder": 7,
+          "textEn": "Presently I heard a slight groan, and I knew it was the groan of mortal terror. It was not a groan of pain or of grief — oh, no! — it was the low stifled sound that arises from the bottom of the soul when overcharged with awe. I knew the sound well. Many a night, just at midnight, when all the world slept, it has welled up from my own bosom, deepening, with its dreadful echo, the terrors that distracted me. I say I knew it well. I knew what the old man felt, and pitied him, although I chuckled at heart. I knew that he had been lying awake ever since the first slight noise, when he had turned in the bed. His fears had been ever since growing upon him. He had been trying to fancy them causeless, but could not. He had been saying to himself — “It is nothing but the wind in the chimney — it is only a mouse crossing the floor,” or “it is merely a cricket which has made a single chirp.” Yes, he has been trying to comfort himself with these suppositions: but he had found all in vain. All in vain; because Death, in approaching him had stalked with his black shadow before him, and enveloped the victim. And it was the mournful influence of the unperceived shadow that caused him to feel — although he neither saw nor heard — to feel the presence of my head within the room.",
+          "textZhTW": "不一會兒，我聽到一聲很輕很輕的呻吟，那不是痛苦或悲傷的呻吟，我知道，那是臨死的恐懼呻吟。呻吟聲相當低悶，像是打從靈魂深處發起顫來。我太清楚這種呻吟了！有多少個午夜，當全世界都已入睡，將死的恐懼感就開始爬上我的胸口，迸出恐怖的呻吟聲，回聲驚怖駭人，揮之不去；所以，我說我對這種呻吟聲再清楚也不過！我真的知道老人心中的感受，而且打從心底同情他，不過儘管如此，我還是忍不住在心底竊笑。\n\n我知道他從聽到我竊笑的聲音開始，就一直醒著不敢睡，他心中的恐懼不斷擴大，幻想這一切都是他自己嚇自己，他對自己說：「那個怪聲，不過是風吹過煙囪所發出、不過是老鼠穿越地板時所發出、不過是蟋蟀發出的唧唧聲罷了。」老人試著用這些假想來使自已寬心、好過一點，然而，還是沒有用。沒錯，這種粉飾太平的假想一點用也沒有！因為死神已經來臨，祂正拖著黑色的身影悄悄靠近，死亡的氛圍已包圍了老人。縱使老人看不見也聽不到任何聲音，但他仍感覺到了我從門縫間伸出的頭，是的，他已嗅出死亡將至的陰慘氣息。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-07",
+            "lineStart": 15,
+            "lineEnd": 15
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-09",
+              "lineStart": 19,
+              "lineEnd": 19
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-10",
+              "lineStart": 21,
+              "lineEnd": 21
+            }
+          ],
+          "metrics": {
+            "enWords": 246,
+            "zhChars": 426
+          },
+          "zhAlignment": "one-to-many",
+          "zhBlocks": [
+            {
+              "zh": [
+                "ZH-09"
+              ],
+              "enSentenceStart": 1,
+              "enSentenceEnd": 6
+            },
+            {
+              "zh": [
+                "ZH-10"
+              ],
+              "enSentenceStart": 7,
+              "enSentenceEnd": 13
+            }
+          ],
+          "cueAlignment": [
+            {
+              "order": 1,
+              "enSpec": [
+                1,
+                {
+                  "s": 2,
+                  "from": 1,
+                  "to": 14
+                }
+              ],
+              "textEn": "Presently I heard a slight groan, and I knew it was the groan of mortal terror. It was not a groan of pain or of grief — oh, no! —",
+              "textZhTW": "不一會兒，我聽到一聲很輕很輕的呻吟，那不是痛苦或悲傷的呻吟，我知道，那是臨死的恐懼呻吟。"
+            },
+            {
+              "order": 2,
+              "enSpec": [
+                {
+                  "s": 2,
+                  "from": 15,
+                  "to": 32
+                },
+                3
+              ],
+              "textEn": "it was the low stifled sound that arises from the bottom of the soul when overcharged with awe. I knew the sound well.",
+              "textZhTW": "呻吟聲相當低悶，像是打從靈魂深處發起顫來。我太清楚這種呻吟了！"
+            },
+            {
+              "order": 3,
+              "enSpec": [
+                4
+              ],
+              "textEn": "Many a night, just at midnight, when all the world slept, it has welled up from my own bosom, deepening, with its dreadful echo, the terrors that distracted me.",
+              "textZhTW": "有多少個午夜，當全世界都已入睡，將死的恐懼感就開始爬上我的胸口，迸出恐怖的呻吟聲，回聲驚怖駭人，揮之不去；所以，我說我對這種呻吟聲再清楚也不過！"
+            },
+            {
+              "order": 4,
+              "enSpec": [
+                5,
+                6
+              ],
+              "textEn": "I say I knew it well. I knew what the old man felt, and pitied him, although I chuckled at heart.",
+              "textZhTW": "我真的知道老人心中的感受，而且打從心底同情他，不過儘管如此，我還是忍不住在心底竊笑。"
+            },
+            {
+              "order": 5,
+              "enSpec": [
+                7
+              ],
+              "textEn": "I knew that he had been lying awake ever since the first slight noise, when he had turned in the bed.",
+              "textZhTW": "我知道他從聽到我竊笑的聲音開始，就一直醒著不敢睡，"
+            },
+            {
+              "order": 6,
+              "enSpec": [
+                8,
+                9
+              ],
+              "textEn": "His fears had been ever since growing upon him. He had been trying to fancy them causeless, but could not.",
+              "textZhTW": "他心中的恐懼不斷擴大，幻想這一切都是他自己嚇自己，"
+            },
+            {
+              "order": 7,
+              "enSpec": [
+                10
+              ],
+              "textEn": "He had been saying to himself — “It is nothing but the wind in the chimney — it is only a mouse crossing the floor,” or “it is merely a cricket which has made a single chirp.”",
+              "textZhTW": "他對自己說：「那個怪聲，不過是風吹過煙囪所發出、不過是老鼠穿越地板時所發出、不過是蟋蟀發出的唧唧聲罷了。」"
+            },
+            {
+              "order": 8,
+              "enSpec": [
+                11,
+                {
+                  "s": 12,
+                  "from": 1,
+                  "to": 3
+                }
+              ],
+              "textEn": "Yes, he has been trying to comfort himself with these suppositions: but he had found all in vain. All in vain;",
+              "textZhTW": "老人試著用這些假想來使自已寬心、好過一點，然而，還是沒有用。沒錯，這種粉飾太平的假想一點用也沒有！"
+            },
+            {
+              "order": 9,
+              "enSpec": [
+                {
+                  "s": 12,
+                  "from": 4,
+                  "to": 20
+                }
+              ],
+              "textEn": "because Death, in approaching him had stalked with his black shadow before him, and enveloped the victim.",
+              "textZhTW": "因為死神已經來臨，祂正拖著黑色的身影悄悄靠近，死亡的氛圍已包圍了老人。"
+            },
+            {
+              "order": 10,
+              "enSpec": [
+                13
+              ],
+              "textEn": "And it was the mournful influence of the unperceived shadow that caused him to feel — although he neither saw nor heard — to feel the presence of my head within the room.",
+              "textZhTW": "縱使老人看不見也聽不到任何聲音，但他仍感覺到了我從門縫間伸出的頭，是的，他已嗅出死亡將至的陰慘氣息。"
+            }
+          ],
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "英文長段，繁中拆成兩段（ZH-09～10）。",
+            "繁中把老人的自我安慰與死神陰影分段敘述，字幕需按語意重新切分。"
+          ]
+        },
+        {
+          "id": "scene-04-line-002",
+          "sceneId": "scene-04",
+          "order": 2,
+          "globalOrder": 8,
+          "textEn": "When I had waited a long time, very patiently, without hearing him lie down, I resolved to open a little — a very, very little crevice in the lantern. So I opened it — you cannot imagine how stealthily, stealthily — until, at length a single dim ray, like the thread of the spider, shot from out the crevice and fell upon the vulture eye.",
+          "textZhTW": "我耐心地等了很長一段時間，還是沒聽見老人再次躺回床上的聲音，我因而決定讓提燈透出很細微、很細微的光線。我小心翼翼地打開提燈蓋（你根本無法想像我的動作有多輕巧），我只開了一小方縫隙，提燈於是射出一道蜘蛛絲般的微弱光線，我試著調整角度，讓這微光落在那隻禿鷹般的眼睛上。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-08",
+            "lineStart": 17,
+            "lineEnd": 17
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-11",
+              "lineStart": 23,
+              "lineEnd": 23
+            }
+          ],
+          "metrics": {
+            "enWords": 62,
+            "zhChars": 132
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [],
+          "notes": [
+            "對照相對直接；仍建議人工確認「蜘蛛絲般的微光」等意象的斷句。"
+          ]
+        },
+        {
+          "id": "scene-04-line-003",
+          "sceneId": "scene-04",
+          "order": 3,
+          "globalOrder": 9,
+          "textEn": "It was open — wide, wide open — and I grew furious as I gazed upon it. I saw it with perfect distinctness — all a dull blue, with a hideous veil over it that chilled the very marrow in my bones; but I could see nothing else of the old man’s face or person: for I had directed the ray as if by instinct, precisely upon the damned spot.",
+          "textZhTW": "那隻眼睜著！那隻禿鷹般的眼睛是睜開的，睜得很大、很大！我愈凝望，心中就愈發暴怒生氣。那顆蒙上薄霧一般的淡藍色眼珠，在我眼前愈發清晰地睜大著，我打從心底發出冷顫，全身的骨血都因害怕而凍結。我直覺地將光源射向老人的眼睛，只管鎖定那顆該死的眼珠，其他一概不管。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-09",
+            "lineStart": 19,
+            "lineEnd": 19
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-12",
+              "lineStart": 25,
+              "lineEnd": 25
+            }
+          ],
+          "metrics": {
+            "enWords": 67,
+            "zhChars": 127
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把「a hideous veil」譯為「蒙上薄霧」並重組句式；語意相符。"
+          ]
+        },
+        {
+          "id": "scene-04-line-004",
+          "sceneId": "scene-04",
+          "order": 4,
+          "globalOrder": 10,
+          "textEn": "And now have I not told you that what you mistake for madness is but over acuteness of the senses? — now, I say, there came to my ears a low, dull, quick sound, such as a watch makes when enveloped in cotton. I knew that sound well, too. It was the beating of the old man’s heart. It increased my fury, as the beating of a drum stimulates the soldier into courage.",
+          "textZhTW": "我不是告訴過你，別錯把我當瘋子看待嗎？瘋子怎可能有如此敏銳的感官知覺呢？此刻，我的耳邊響起一連串短促、低悶的聲音，那聲音就像手錶被棉布蓋住後，發出的悶悶滴答聲。關於這聲音的來歷，我也知之甚詳，沒錯，這正是老人的心跳聲，這聲音猶如激勵戰士鬥志的鼕鼕戰鼓一般，暴怒地激發著我行動！行動！",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-10",
+            "lineStart": 21,
+            "lineEnd": 21
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-13",
+              "lineStart": 27,
+              "lineEnd": 27
+            }
+          ],
+          "metrics": {
+            "enWords": 72,
+            "zhChars": 141
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把心跳比喻為戰鼓，並補入「行動！行動！」；語氣較英文強烈。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "order": 5,
+      "titleEn": "The Murder",
+      "titleZhTW": "行凶",
+      "summaryZhTW": "心跳聲大到無法忍受，敘述者撲向老人，將他拖到地上並用床墊悶死。",
+      "sourceEnParagraphs": [
+        "EN-11"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-14",
+        "ZH-15"
+      ],
+      "unitIds": [
+        "scene-05-line-001"
+      ],
+      "metrics": {
+        "enWords": 273,
+        "zhChars": 565,
+        "unitCount": 1
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-05-line-001",
+          "sceneId": "scene-05",
+          "order": 1,
+          "globalOrder": 11,
+          "textEn": "But even yet I refrained and kept still. I scarcely breathed. I held the lantern motionless. I tried how steadily I could maintain the ray upon the eye. Meantime the hellish tattoo of the heart increased. It grew quicker and quicker, and louder and louder every instant. The old man’s terror must have been extreme! It grew louder, I say, louder every moment! — do you mark me well? I have told you that I am nervous: so I am. And now at the dead hour of the night, amid the dreadful silence of that old house, so strange a noise as this excited me to uncontrollable terror. Yet, for some minutes longer I refrained and stood still. But the beating grew louder, louder! I thought the heart must burst. And now a new anxiety seized me — the sound would be heard by a neighbor! The old man’s hour had come! With a loud yell, I threw open the lantern and leaped into the room. He shrieked once — once only. In an instant I dragged him to the floor, and pulled the heavy bed over him. I then smiled gaily, to find the deed so far done. But, for many minutes, the heart beat on with a muffled sound. This, however, did not vex me; it would not be heard through the wall. At length it ceased. The old man was dead. I removed the bed and examined the corpse. Yes, he was stone, stone dead. I placed my hand upon the heart and held it there many minutes. There was no pulsation. He was stone dead. His eye would trouble me no more.",
+          "textZhTW": "我終究還是克制住了行凶的欲望，並保持鎮靜不動，連大氣都不敢喘。我一動也不動地拿著提燈，試著一直將光束對準那隻禿鷹般的眼。同一時間，那戰鼓般的心跳聲也愈發大聲地響著，它愈跳愈快、愈跳愈大聲，一刻也不停。老人一定是極度地驚恐，才會發出如此大的心跳聲吧，這心跳真的愈跳愈大聲……你能體會我所感覺的一切嗎？我早說過我是個神經緊張的人，這可一點不假！在這萬籟俱寂的深夜，老宅也陷入一片死寂，但詭異的心跳聲卻使我不能自已地驚恐害怕著。接下來的幾分鐘，我又試著鎮定下來、靜止不動，但還是沒有用，老人的心跳仍舊愈跳愈大聲，我想，他的心臟一定就要爆炸了。而且，此刻我的心中又浮起另一層焦慮，那就是再這樣下去，老人巨大的心跳聲一定會被鄰居聽見！\n\n就是現在，老人領死吧！我大叫一聲，把燈完全打亮，跳進他的房裡；老人尖叫了一聲，僅僅這麼一聲。我立刻把老人從床上拖到地上，再用厚重的床墊悶住他；完成了殺人計畫，我開心得意地笑了。但老人的心跳聲卻隔著床墊，又悶悶地跳了好幾分鐘；不過，這並不困擾我，因為隔著床墊，心跳聲不致穿透牆壁被人聽見。終於，該死的心跳聲停止了，老人死去了。我搬開床墊，好好檢查屍體一番，是的，他像石頭一樣動也不動了，他真的死了。我伸出手，擱在老人的心窩上方，靜止了好幾分鐘，確定心跳完全停了，他是真的死了。他那禿鷹般的眼將再也折磨不了我！",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-11",
+            "lineStart": 23,
+            "lineEnd": 23
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-14",
+              "lineStart": 29,
+              "lineEnd": 29
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-15",
+              "lineStart": 31,
+              "lineEnd": 31
+            }
+          ],
+          "metrics": {
+            "enWords": 273,
+            "zhChars": 565
+          },
+          "zhAlignment": "one-to-many",
+          "zhBlocks": [
+            {
+              "zh": [
+                "ZH-14"
+              ],
+              "enSentenceStart": 1,
+              "enSentenceEnd": 14
+            },
+            {
+              "zh": [
+                "ZH-15"
+              ],
+              "enSentenceStart": 15,
+              "enSentenceEnd": 29
+            }
+          ],
+          "cueAlignment": [
+            {
+              "order": 1,
+              "enSpec": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "textEn": "But even yet I refrained and kept still. I scarcely breathed. I held the lantern motionless. I tried how steadily I could maintain the ray upon the eye.",
+              "textZhTW": "我終究還是克制住了行凶的欲望，並保持鎮靜不動，連大氣都不敢喘。我一動也不動地拿著提燈，試著一直將光束對準那隻禿鷹般的眼。"
+            },
+            {
+              "order": 2,
+              "enSpec": [
+                5,
+                6
+              ],
+              "textEn": "Meantime the hellish tattoo of the heart increased. It grew quicker and quicker, and louder and louder every instant.",
+              "textZhTW": "同一時間，那戰鼓般的心跳聲也愈發大聲地響著，它愈跳愈快、愈跳愈大聲，一刻也不停。"
+            },
+            {
+              "order": 3,
+              "enSpec": [
+                7,
+                8
+              ],
+              "textEn": "The old man’s terror must have been extreme! It grew louder, I say, louder every moment! — do you mark me well?",
+              "textZhTW": "老人一定是極度地驚恐，才會發出如此大的心跳聲吧，這心跳真的愈跳愈大聲……你能體會我所感覺的一切嗎？"
+            },
+            {
+              "order": 4,
+              "enSpec": [
+                9
+              ],
+              "textEn": "I have told you that I am nervous: so I am.",
+              "textZhTW": "我早說過我是個神經緊張的人，這可一點不假！"
+            },
+            {
+              "order": 5,
+              "enSpec": [
+                10
+              ],
+              "textEn": "And now at the dead hour of the night, amid the dreadful silence of that old house, so strange a noise as this excited me to uncontrollable terror.",
+              "textZhTW": "在這萬籟俱寂的深夜，老宅也陷入一片死寂，但詭異的心跳聲卻使我不能自已地驚恐害怕著。"
+            },
+            {
+              "order": 6,
+              "enSpec": [
+                11,
+                12,
+                13
+              ],
+              "textEn": "Yet, for some minutes longer I refrained and stood still. But the beating grew louder, louder! I thought the heart must burst.",
+              "textZhTW": "接下來的幾分鐘，我又試著鎮定下來、靜止不動，但還是沒有用，老人的心跳仍舊愈跳愈大聲，我想，他的心臟一定就要爆炸了。"
+            },
+            {
+              "order": 7,
+              "enSpec": [
+                14,
+                15
+              ],
+              "textEn": "And now a new anxiety seized me — the sound would be heard by a neighbor! The old man’s hour had come!",
+              "textZhTW": "而且，此刻我的心中又浮起另一層焦慮，那就是再這樣下去，老人巨大的心跳聲一定會被鄰居聽見！就是現在，老人領死吧！"
+            },
+            {
+              "order": 8,
+              "enSpec": [
+                16,
+                17
+              ],
+              "textEn": "With a loud yell, I threw open the lantern and leaped into the room. He shrieked once — once only.",
+              "textZhTW": "我大叫一聲，把燈完全打亮，跳進他的房裡；老人尖叫了一聲，僅僅這麼一聲。"
+            },
+            {
+              "order": 9,
+              "enSpec": [
+                18,
+                19
+              ],
+              "textEn": "In an instant I dragged him to the floor, and pulled the heavy bed over him. I then smiled gaily, to find the deed so far done.",
+              "textZhTW": "我立刻把老人從床上拖到地上，再用厚重的床墊悶住他；完成了殺人計畫，我開心得意地笑了。"
+            },
+            {
+              "order": 10,
+              "enSpec": [
+                20,
+                21
+              ],
+              "textEn": "But, for many minutes, the heart beat on with a muffled sound. This, however, did not vex me; it would not be heard through the wall.",
+              "textZhTW": "但老人的心跳聲卻隔著床墊，又悶悶地跳了好幾分鐘；不過，這並不困擾我，因為隔著床墊，心跳聲不致穿透牆壁被人聽見。"
+            },
+            {
+              "order": 11,
+              "enSpec": [
+                22,
+                23
+              ],
+              "textEn": "At length it ceased. The old man was dead.",
+              "textZhTW": "終於，該死的心跳聲停止了，老人死去了。"
+            },
+            {
+              "order": 12,
+              "enSpec": [
+                24,
+                25
+              ],
+              "textEn": "I removed the bed and examined the corpse. Yes, he was stone, stone dead.",
+              "textZhTW": "我搬開床墊，好好檢查屍體一番，是的，他像石頭一樣動也不動了，他真的死了。"
+            },
+            {
+              "order": 13,
+              "enSpec": [
+                26,
+                27,
+                28
+              ],
+              "textEn": "I placed my hand upon the heart and held it there many minutes. There was no pulsation. He was stone dead.",
+              "textZhTW": "我伸出手，擱在老人的心窩上方，靜止了好幾分鐘，確定心跳完全停了，他是真的死了。"
+            },
+            {
+              "order": 14,
+              "enSpec": [
+                29
+              ],
+              "textEn": "His eye would trouble me no more.",
+              "textZhTW": "他那禿鷹般的眼將再也折磨不了我！"
+            }
+          ],
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "英文長段，繁中拆成兩段（ZH-14～15）。",
+            "繁中把「hellish tattoo」譯為「戰鼓般的心跳」，並補入「就是現在，老人領死吧！」等戲劇化語句。",
+            "此段含殺人描寫；內容警示僅作素材註記，不在本次作業範圍。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "order": 6,
+      "titleEn": "Concealment",
+      "titleZhTW": "藏屍",
+      "summaryZhTW": "敘述者肢解屍體，撬起三塊地板藏入夾層，清理血跡，並確信無人能察覺。",
+      "sourceEnParagraphs": [
+        "EN-12",
+        "EN-13"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-16",
+        "ZH-17"
+      ],
+      "unitIds": [
+        "scene-06-line-001",
+        "scene-06-line-002"
+      ],
+      "metrics": {
+        "enWords": 122,
+        "zhChars": 259,
+        "unitCount": 2
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-06-line-001",
+          "sceneId": "scene-06",
+          "order": 1,
+          "globalOrder": 12,
+          "textEn": "If still you think me mad, you will think so no longer when I describe the wise precautions I took for the concealment of the body. The night waned, and I worked hastily, but in silence. First of all I dismembered the corpse. I cut off the head and the arms and the legs.",
+          "textZhTW": "如果你到現在還認為我是瘋子，那麼，等你聽完我是何等聰明地藏匿屍體之後，你就不會再這麼認為啦！夜愈來愈深，我倉促但安靜地處置老人的屍體；第一步，就是肢解屍體，我切下了他的頭部和四肢。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-12",
+            "lineStart": 25,
+            "lineEnd": 25
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-16",
+              "lineStart": 33,
+              "lineEnd": 33
+            }
+          ],
+          "metrics": {
+            "enWords": 54,
+            "zhChars": 90
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "content-warning",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "含肢解屍體描述；內容警示僅作素材註記，不在本次作業範圍。",
+            "繁中把「I dismembered the corpse」具體化為「肢解屍體」，語意相符。"
+          ]
+        },
+        {
+          "id": "scene-06-line-002",
+          "sceneId": "scene-06",
+          "order": 2,
+          "globalOrder": 13,
+          "textEn": "I then took up three planks from the flooring of the chamber, and deposited all between the scantlings. I then replaced the boards so cleverly, so cunningly, that no human eye — not even his — could have detected any thing wrong. There was nothing to wash out — no stain of any kind — no blood-spot whatever. I had been too wary for that. A tub had caught all — ha! ha!",
+          "textZhTW": "接著，我從老人的房間地板撬起三塊木板，把肢解後的屍塊全都丟進木頭地板的夾層，然後再把這三塊木板聰明巧妙地填回去，如此一來，便無人能看出地板下藏著屍體，哈！即使是那隻禿鷹般的眼也看不出來。地板上並未留下任何血跡污漬，關於這一點，我不得不稱讚自己的聰明謹慎，我是在浴缸裡肢解屍體，一切污漬痕跡全都被沖刷得一乾二淨，這一切都太完美了，可不是嗎？",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-13",
+            "lineStart": 27,
+            "lineEnd": 27
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-17",
+              "lineStart": 35,
+              "lineEnd": 35
+            }
+          ],
+          "metrics": {
+            "enWords": 68,
+            "zhChars": 169
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "content-warning",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中補入「我是在浴缸裡肢解屍體」，英文原句為「A tub had caught all」；語意相近但細節更明確。",
+            "藏屍手法與「no stain of any kind」的對應需人工校對。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "order": 7,
+      "titleEn": "The Police Visit",
+      "titleZhTW": "警方來訪",
+      "summaryZhTW": "清晨四點，三名警官因鄰居聽見尖叫而來；敘述者從容招待，甚至坐在藏屍處正上方。",
+      "sourceEnParagraphs": [
+        "EN-14",
+        "EN-15",
+        "EN-16"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-18",
+        "ZH-19",
+        "ZH-20"
+      ],
+      "unitIds": [
+        "scene-07-line-001",
+        "scene-07-line-002",
+        "scene-07-line-003"
+      ],
+      "metrics": {
+        "enWords": 307,
+        "zhChars": 594,
+        "unitCount": 3
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-07-line-001",
+          "sceneId": "scene-07",
+          "order": 1,
+          "globalOrder": 14,
+          "textEn": "When I had made an end of these labors, it was four o ‘clock — still dark as midnight. As the bell sounded the hour, there came a knocking at the street door. I went down to open it with a light heart, — for what had I now to fear? There entered three men, who introduced themselves, with perfect suavity, as officers of the police. A shriek had been heard by a neighbor during the night; suspicion of foul play had been aroused; information had been lodged at the police office, and they (the officers) had been deputed to search the premises.",
+          "textZhTW": "處置完屍體已是清晨四點鐘，夜色仍舊深沉漆黑。當時鐘敲起整點四點的鐘聲，大門也傳來了敲門聲。我輕鬆地下樓開了門，畢竟，我已處理好了一切，還有什麼好怕的呢？訪客是三位警官，他們十分客氣有禮地介紹著自己，並且說明之所以登門盤查，是因為隔壁鄰居在夜裡聽見了尖叫聲，懷疑可能有人遭到謀殺，因而馬上向警方報案，他們三位於是奉命前來調查。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-14",
+            "lineStart": 29,
+            "lineEnd": 29
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-18",
+              "lineStart": 37,
+              "lineEnd": 37
+            }
+          ],
+          "metrics": {
+            "enWords": 101,
+            "zhChars": 162
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把「I went down to open it with a light heart」譯得較口語；語意相符。"
+          ]
+        },
+        {
+          "id": "scene-07-line-002",
+          "sceneId": "scene-07",
+          "order": 2,
+          "globalOrder": 15,
+          "textEn": "I smiled, — for what had I to fear? I bade the gentlemen welcome. The shriek, I said, was my own in a dream. The old man, I mentioned, was absent in the country. I took my visitors all over the house. I bade them search — search well. I led them, at length, to his chamber. I showed them his treasures, secure, undisturbed. In the enthusiasm of my confidence, I brought chairs into the room, and desired them here to rest from their fatigues, while I myself, in the wild audacity of my perfect triumph, placed my own seat upon the very spot beneath which reposed the corpse of the victim.",
+          "textZhTW": "聽了警官們的來意，我微笑以對，畢竟，我已處理好了一切，還有什麼好怕的呢？我對他們說，那個尖叫聲應該是我自己在睡夢中發出的；至於和我一塊兒同住的老人，他目前人並不在國內。我帶著訪客巡視整棟房子，並請他們儘管仔細搜查。最後，我帶他們來到老人的房間，確認老人的金銀財寶安全無虞，絲毫沒有被人碰過的痕跡。出於對自己殺人及毀屍滅跡手法的滿滿自信，我甚至熱情地拿了幾張椅子到老人房裡，請警官們坐下來歇歇腿，我則像是宣告大勝利一般，毫無所懼地坐在屍體藏匿處正上方。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-15",
+            "lineStart": 31,
+            "lineEnd": 31
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-19",
+              "lineStart": 39,
+              "lineEnd": 39
+            }
+          ],
+          "metrics": {
+            "enWords": 110,
+            "zhChars": 225
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把「in the wild audacity of my perfect triumph」譯為「像是宣告大勝利一般」；語氣相符。"
+          ]
+        },
+        {
+          "id": "scene-07-line-003",
+          "sceneId": "scene-07",
+          "order": 3,
+          "globalOrder": 16,
+          "textEn": "The officers were satisfied. My manner had convinced them. I was singularly at ease. They sat, and while I answered cheerily, they chatted of familiar things. But, ere long, I felt myself getting pale and wished them gone. My head ached, and I fancied a ringing in my ears: but still they sat and still chatted. The ringing became more distinct: — it continued and became more distinct: I talked more freely to get rid of the feeling: but it continued and gained definitiveness — until, at length, I found that the noise was not within my ears.",
+          "textZhTW": "我的舉止神態一派輕鬆自在，讓警官們對我不疑有他，這也使我更感到放心。他們坐著閒聊了起來，我則是開心地搭著腔。但不一會兒，我開始感到面色發白，很希望他們趕緊離開。接著，我感到頭痛，而且覺得耳朵裡好像有聲音「砰砰」作響，然而，警官們聊得正開心，絲毫沒有要離開的意思。耳朵的「砰砰」聲愈來愈清晰，我便故意大聲恣意地說著話，想用說話聲掩蓋過「砰砰」聲；但「砰砰」聲仍一直存在，揮之不去，最後，我發現這聲音並非來自我的耳朵。",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-16",
+            "lineStart": 33,
+            "lineEnd": 33
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-20",
+              "lineStart": 41,
+              "lineEnd": 41
+            }
+          ],
+          "metrics": {
+            "enWords": 96,
+            "zhChars": 207
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "繁中把「ringing in my ears」具體化為「砰砰」聲；字幕是否採用此擬聲待確認。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "order": 8,
+      "titleEn": "The Confession",
+      "titleZhTW": "崩潰招供",
+      "summaryZhTW": "敘述者耳中的心跳聲越來越響，認為警官在嘲弄他，最終崩潰招認。",
+      "sourceEnParagraphs": [
+        "EN-17",
+        "EN-18"
+      ],
+      "sourceZhTWParagraphs": [
+        "ZH-21",
+        "ZH-22",
+        "ZH-23",
+        "ZH-24"
+      ],
+      "unitIds": [
+        "scene-08-line-001",
+        "scene-08-line-002"
+      ],
+      "metrics": {
+        "enWords": 261,
+        "zhChars": 896,
+        "unitCount": 2
+      },
+      "reviewStatus": "draft",
+      "needsHumanReview": true,
+      "units": [
+        {
+          "id": "scene-08-line-001",
+          "sceneId": "scene-08",
+          "order": 1,
+          "globalOrder": 17,
+          "textEn": "No doubt I now grew very pale; — but I talked more fluently, and with a heightened voice. Yet the sound increased — and what could I do? It was a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton. I gasped for breath — and yet the officers heard it not. I talked more quickly — more vehemently; but the noise steadily increased. I arose and argued about trifles, in a high key and with violent gesticulations; but the noise steadily increased. Why would they not be gone? I paced the floor to and fro with heavy strides, as if excited to fury by the observations of the men — but the noise steadily increased. Oh God! what could I do? I foamed — I raved — I swore! I swung the chair upon which I had been sitting, and grated it upon the boards, but the noise arose over all and continually increased. It grew louder — louder — louder! And still the men chatted pleasantly, and smiled. Was it possible they heard not? Almighty God! — no, no! They heard! — they suspected! — they knew! — they were making a mockery of my horror! — this I thought, and this I think. But anything was better than this agony! Anything was more tolerable than this derision! I could bear those hypocritical smiles no longer! I felt that I must scream or die! — and now — again! — hark! louder! louder! louder! louder! —",
+          "textZhTW": "無疑地，我的臉色一定變得非常蒼白，但我卻更加高談闊論，想壓制住「砰砰」聲。沒想到，這不知來自何方的「砰砰」聲愈來愈大聲，我到底該如何是好？這聲音聽起來像是——一連串短促、低悶的聲音，就像手錶被棉布蓋住後，發出的悶悶滴答聲。我的天啊！這「砰砰」聲是老人的心跳聲！我趕緊深呼吸，試著鎮定下來；幸好，警官們似乎還沒聽見這心跳聲。我開始像連珠炮似地，話愈說愈快，愈說愈慷慨激昂，但還是蓋不掉這該死的心跳聲，而且它似乎愈跳愈大聲、愈跳愈大聲……。言談中，我開始為一些芝麻蒜皮的話題感到惱怒，激動地用高分貝聲調爭論著，還連手帶腳地比劃做手勢，但這心跳聲依舊存在，而且愈跳愈大聲。\n\n我已經對這一切感到厭煩、感到相當不快了，我的情緒變得如此暴怒，就是在對警官們下逐客令，為何他們還不是識相點，趕緊離開呢？我大踏步地在地板上來回走動，想讓警官們認為我和他們話不投機，而且對他們的某些觀點相當不高興，想暗示該結束這場聊天會了。但無論我怎麼做，客人還是賴著不走，而那天殺的心跳聲則愈跳愈大聲、愈跳愈大聲。喔！天啊，我到底該怎麼辦才好？我開始生氣地說話，口沫四濺、語無倫次、大聲喊叫、詛咒、罵髒話樣樣都來，甚至還搖晃起我的椅子，讓它摩擦地板，發出咯吱咯吱聲；然而，還是沒有用，那心跳聲仍然蓋過一切聲響，而且持續升高。它變得——愈來愈大聲——愈來愈大聲了！\n\n但奇怪的是，這些警官為何能夠若無其事一般，繼續談笑風生呢？這天殺的心跳聲跳動得如此大聲，他們怎麼可能沒聽見？喔，我的老天哪，難道是我瘋了不成？不，不可能，他們一定聽見了心跳聲，他們於是懷疑起我來了，他們全都知道了，他們裝模作樣，為的就是嘲笑我、作弄我，他們一定是想看我被恐懼吞沒的樣子——而且，我至今都還這麼認為。我不想跟他們諜對諜玩下去了，我再也不要承受這種精神折磨、忍受這種嘲笑作弄了，我再也受不了他們那虛偽的笑容了！我快崩潰了，再不大聲叫出來，我就會死掉。那心跳聲——你聽——愈來愈大聲——愈來愈大聲——愈來愈大聲——",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-17",
+            "lineStart": 35,
+            "lineEnd": 35
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-21",
+              "lineStart": 43,
+              "lineEnd": 43
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-22",
+              "lineStart": 45,
+              "lineEnd": 45
+            },
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-23",
+              "lineStart": 47,
+              "lineEnd": 47
+            }
+          ],
+          "metrics": {
+            "enWords": 237,
+            "zhChars": 826
+          },
+          "zhAlignment": "one-to-many",
+          "zhBlocks": [
+            {
+              "zh": [
+                "ZH-21"
+              ],
+              "enSentenceStart": 1,
+              "enSentenceEnd": 5
+            },
+            {
+              "zh": [
+                "ZH-22"
+              ],
+              "enSentenceStart": 6,
+              "enSentenceEnd": 13
+            },
+            {
+              "zh": [
+                "ZH-23"
+              ],
+              "enSentenceStart": 14,
+              "enSentenceEnd": 25
+            }
+          ],
+          "cueAlignment": [
+            {
+              "order": 1,
+              "enSpec": [
+                1
+              ],
+              "textEn": "No doubt I now grew very pale; — but I talked more fluently, and with a heightened voice.",
+              "textZhTW": "無疑地，我的臉色一定變得非常蒼白，但我卻更加高談闊論，想壓制住「砰砰」聲。"
+            },
+            {
+              "order": 2,
+              "enSpec": [
+                2
+              ],
+              "textEn": "Yet the sound increased — and what could I do?",
+              "textZhTW": "沒想到，這不知來自何方的「砰砰」聲愈來愈大聲，我到底該如何是好？"
+            },
+            {
+              "order": 3,
+              "enSpec": [
+                3
+              ],
+              "textEn": "It was a low, dull, quick sound — much such a sound as a watch makes when enveloped in cotton.",
+              "textZhTW": "這聲音聽起來像是——一連串短促、低悶的聲音，就像手錶被棉布蓋住後，發出的悶悶滴答聲。"
+            },
+            {
+              "order": 4,
+              "enSpec": [
+                4
+              ],
+              "textEn": "I gasped for breath — and yet the officers heard it not.",
+              "textZhTW": "我的天啊！這「砰砰」聲是老人的心跳聲！我趕緊深呼吸，試著鎮定下來；幸好，警官們似乎還沒聽見這心跳聲。"
+            },
+            {
+              "order": 5,
+              "enSpec": [
+                5
+              ],
+              "textEn": "I talked more quickly — more vehemently; but the noise steadily increased.",
+              "textZhTW": "我開始像連珠炮似地，話愈說愈快，愈說愈慷慨激昂，但還是蓋不掉這該死的心跳聲，而且它似乎愈跳愈大聲、愈跳愈大聲……。"
+            },
+            {
+              "order": 6,
+              "enSpec": [
+                6
+              ],
+              "textEn": "I arose and argued about trifles, in a high key and with violent gesticulations; but the noise steadily increased.",
+              "textZhTW": "言談中，我開始為一些芝麻蒜皮的話題感到惱怒，激動地用高分貝聲調爭論著，還連手帶腳地比劃做手勢，但這心跳聲依舊存在，而且愈跳愈大聲。"
+            },
+            {
+              "order": 7,
+              "enSpec": [
+                7
+              ],
+              "textEn": "Why would they not be gone?",
+              "textZhTW": "我已經對這一切感到厭煩、感到相當不快了，我的情緒變得如此暴怒，就是在對警官們下逐客令，為何他們還不是識相點，趕緊離開呢？"
+            },
+            {
+              "order": 8,
+              "enSpec": [
+                8
+              ],
+              "textEn": "I paced the floor to and fro with heavy strides, as if excited to fury by the observations of the men — but the noise steadily increased.",
+              "textZhTW": "我大踏步地在地板上來回走動，想讓警官們認為我和他們話不投機，而且對他們的某些觀點相當不高興，想暗示該結束這場聊天會了。但無論我怎麼做，客人還是賴著不走，而那天殺的心跳聲則愈跳愈大聲、愈跳愈大聲。"
+            },
+            {
+              "order": 9,
+              "enSpec": [
+                9,
+                10
+              ],
+              "textEn": "Oh God! what could I do?",
+              "textZhTW": "喔！天啊，我到底該怎麼辦才好？"
+            },
+            {
+              "order": 10,
+              "enSpec": [
+                11,
+                12
+              ],
+              "textEn": "I foamed — I raved — I swore! I swung the chair upon which I had been sitting, and grated it upon the boards, but the noise arose over all and continually increased.",
+              "textZhTW": "我開始生氣地說話，口沫四濺、語無倫次、大聲喊叫、詛咒、罵髒話樣樣都來，甚至還搖晃起我的椅子，讓它摩擦地板，發出咯吱咯吱聲；然而，還是沒有用，那心跳聲仍然蓋過一切聲響，而且持續升高。"
+            },
+            {
+              "order": 11,
+              "enSpec": [
+                13
+              ],
+              "textEn": "It grew louder — louder — louder!",
+              "textZhTW": "它變得——愈來愈大聲——愈來愈大聲了！"
+            },
+            {
+              "order": 12,
+              "enSpec": [
+                14
+              ],
+              "textEn": "And still the men chatted pleasantly, and smiled.",
+              "textZhTW": "但奇怪的是，這些警官為何能夠若無其事一般，繼續談笑風生呢？"
+            },
+            {
+              "order": 13,
+              "enSpec": [
+                15,
+                16
+              ],
+              "textEn": "Was it possible they heard not? Almighty God! — no, no!",
+              "textZhTW": "這天殺的心跳聲跳動得如此大聲，他們怎麼可能沒聽見？喔，我的老天哪，難道是我瘋了不成？"
+            },
+            {
+              "order": 14,
+              "enSpec": [
+                17
+              ],
+              "textEn": "They heard! — they suspected! — they knew! — they were making a mockery of my horror! — this I thought, and this I think.",
+              "textZhTW": "不，不可能，他們一定聽見了心跳聲，他們於是懷疑起我來了，他們全都知道了，他們裝模作樣，為的就是嘲笑我、作弄我，他們一定是想看我被恐懼吞沒的樣子——而且，我至今都還這麼認為。"
+            },
+            {
+              "order": 15,
+              "enSpec": [
+                18,
+                19,
+                20
+              ],
+              "textEn": "But anything was better than this agony! Anything was more tolerable than this derision! I could bear those hypocritical smiles no longer!",
+              "textZhTW": "我不想跟他們諜對諜玩下去了，我再也不要承受這種精神折磨、忍受這種嘲笑作弄了，我再也受不了他們那虛偽的笑容了！"
+            },
+            {
+              "order": 16,
+              "enSpec": [
+                21
+              ],
+              "textEn": "I felt that I must scream or die! — and now — again! — hark!",
+              "textZhTW": "我快崩潰了，再不大聲叫出來，我就會死掉。"
+            },
+            {
+              "order": 17,
+              "enSpec": [
+                22,
+                23,
+                24,
+                25
+              ],
+              "textEn": "louder! louder! louder! louder! —",
+              "textZhTW": "那心跳聲——你聽——愈來愈大聲——愈來愈大聲——愈來愈大聲——"
+            }
+          ],
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "translation-paraphrase",
+            "zh-one-to-many"
+          ],
+          "notes": [
+            "英文長段，繁中拆成三段（ZH-21～23）。",
+            "繁中大量使用「砰砰」擬聲與口語化改寫，字幕需逐句校對。",
+            "此段節奏最快、情緒最強，時間軸誤差也最容易被察覺。"
+          ]
+        },
+        {
+          "id": "scene-08-line-002",
+          "sceneId": "scene-08",
+          "order": 2,
+          "globalOrder": 18,
+          "textEn": "“Villains!” I shrieked, “dissemble no more! I admit the deed! — tear up the planks! — here, here! — it is the beating of his hideous heart!”",
+          "textZhTW": "「人是我殺的，」我放聲尖叫著，「我不想再隱瞞下去了，我承認我殺了那老頭。撬開這些木板，就是這裡的木板，老人該死的心跳聲就是從這裡發出來的！」",
+          "sourceEn": {
+            "file": "The Tell-Tale Heart.txt",
+            "paragraphId": "EN-18",
+            "lineStart": 37,
+            "lineEnd": 37
+          },
+          "sourceZhTW": [
+            {
+              "file": "The Tell-Tale Heart_zh-TW.txt",
+              "paragraphId": "ZH-24",
+              "lineStart": 49,
+              "lineEnd": 49
+            }
+          ],
+          "metrics": {
+            "enWords": 24,
+            "zhChars": 70
+          },
+          "zhAlignment": "one-to-one",
+          "zhBlocks": null,
+          "cueAlignment": null,
+          "audio": null,
+          "startMs": null,
+          "endMs": null,
+          "reviewStatus": "draft",
+          "needsHumanReview": true,
+          "reviewFlags": [
+            "ending-dialogue",
+            "translation-paraphrase"
+          ],
+          "notes": [
+            "英文結尾是「Villains! … dissemble no more! …」，繁中改寫為「人是我殺的……我不想再隱瞞下去了」。",
+            "指涉與語氣不同（英文先罵警官，繁中先自白）；字幕策略需人工確認。"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewChecklist": [
+    "確認 8 個場景邊界與 18 個英文段落的起訖（正文 00:11.208–00:16:12.150 已由使用者聽校確認）。",
+    "抽查 4 個一對多 line 的人工字幕對位與直式手機顯示長度：EN-03、EN-07、EN-11、EN-17。",
+    "確認其餘 14 個 line 的自動繁中切分點是否需要微調。",
+    "確認字幕斷句、繁中擬聲（砰砰）與結尾招供的用語策略。",
+    "確認遊戲中是否需要同時顯示英文原文與繁中字幕。"
+  ],
+  "handoff": {
+    "forCodex": [
+      "可直接讀取 scenes[].units[].textEn / textZhTW；不要假設英文與繁中句數相同。",
+      "startMs / endMs 在切分草案中刻意留 null；時間軸草案見 workspace/audio/timeline.draft.json。",
+      "unit.reviewFlags 可用來決定是否顯示「待校對」提示或切換字幕語言。"
+    ],
+    "forAntigravity": [
+      "請以 360×640、390×844、430×932 等直式尺寸檢查長段落字幕的可讀性。",
+      "scene-04 與 scene-08 的句子密度最高，優先檢查字幕換行與遮擋。"
+    ],
+    "forHumanReviewer": [
+      "確認 8 個場景邊界與 18 個英文段落的起訖（正文 00:11.208–00:16:12.150 已由使用者聽校確認）。",
+      "抽查 4 個一對多 line 的人工字幕對位與直式手機顯示長度：EN-03、EN-07、EN-11、EN-17。",
+      "確認其餘 14 個 line 的自動繁中切分點是否需要微調。",
+      "確認字幕斷句、繁中擬聲（砰砰）與結尾招供的用語策略。",
+      "確認遊戲中是否需要同時顯示英文原文與繁中字幕。"
+    ]
+  }
+}
